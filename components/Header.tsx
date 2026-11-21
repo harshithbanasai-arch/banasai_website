@@ -80,7 +80,7 @@ export default function Header({ lang = "en", switchHref }: HeaderProps) {
             </li>
             <li>
               <a
-                href="https://banas-intel-api-1007077428197.asia-south1.run.app/"
+                href="https://banas-intel-api-1083326444190.asia-south1.run.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={navLink}

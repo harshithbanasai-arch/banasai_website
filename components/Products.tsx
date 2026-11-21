@@ -4,7 +4,7 @@ import { FaBrain, FaCamera, FaCogs, FaRobot, FaArrowRight } from "react-icons/fa
 import { type Lang, localPath } from "./i18n";
 
 // For now the live product is the Cloud Run deployment; switch to https://intel.banas-ai.com/ when live.
-const INTEL_URL = "https://banas-intel-api-1007077428197.asia-south1.run.app/";
+const INTEL_URL = "https://banas-intel-api-1083326444190.asia-south1.run.app/";
 
 type ProductCopy = {
   tag: string;

@@ -46,7 +46,7 @@ const Footer = ({ lang = "en" }: { lang?: Lang }) => {
             <Link href={localPath(lang, "/#ecosystem")} className="hover:text-primary transition-colors text-sm">
               {t.ecosystem}
             </Link>
-            <a href="https://banas-intel-api-1007077428197.asia-south1.run.app/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-sm">
+            <a href="https://banas-intel-api-1083326444190.asia-south1.run.app/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-sm">
               Banas Intelligence
             </a>
             <a href={WHATSAPP_COMMUNITY_URL} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-sm">

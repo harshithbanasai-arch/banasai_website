@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 
 // For now the live product is the Cloud Run deployment. Switch this back to
 // https://intel.banas-ai.com/ once that subdomain is live.
-const INTEL_URL = "https://banas-intel-api-1007077428197.asia-south1.run.app/";
+const INTEL_URL = "https://banas-intel-api-1083326444190.asia-south1.run.app/";
 
 export default function BanasIntelPage() {
   permanentRedirect(INTEL_URL);
