@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { FaBrain, FaCamera, FaCogs, FaRobot, FaArrowRight } from "react-icons/fa";
+import { FaBrain, FaCamera, FaCogs, FaRobot, FaArrowRight, FaFilter } from "react-icons/fa";
 import { type Lang, localPath } from "./i18n";
 
 // For now the live product is the Cloud Run deployment; switch to https://intel.banas-ai.com/ when live.
@@ -20,6 +20,8 @@ type Product = {
   name: string;
   href: string;
   external?: boolean;
+  // English-only page: link to it as is from the Kannada homepage too.
+  englishOnly?: boolean;
   copy: Record<Lang, ProductCopy>;
 };
 
@@ -53,6 +55,36 @@ const products: Product[] = [
           "ಸಮುದಾಯದ ಸಲಹೆಯಂತೆ ಮುಂದೆ ಇನ್ನಷ್ಟು ಬೆಳೆಗಳು",
         ],
         cta: "Banas Intelligence ಉಚಿತವಾಗಿ ಬಳಸಿ",
+      },
+    },
+  },
+  {
+    icon: FaFilter,
+    name: "Banas Areca Sorter",
+    href: "/areca-sorter",
+    englishOnly: true,
+    copy: {
+      en: {
+        tag: "In development",
+        tagline: "AI sorter for fresh arecanut after dehusking",
+        body: "Clean nuts go straight on to boiling. Nuts with fibre left on, and cracked or rotten nuts, come off before they reach your workers or your buyers.",
+        points: [
+          "Every nut checked, not a sample",
+          "Less hand inspection after the dehusker",
+          "Built with processors in Karnataka",
+        ],
+        cta: "See the areca sorter",
+      },
+      kn: {
+        tag: "ತಯಾರಿಯಲ್ಲಿದೆ",
+        tagline: "ಸುಲಿದ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ",
+        body: "ಸ್ವಚ್ಛ ಅಡಿಕೆ ನೇರವಾಗಿ ಬೇಯಿಸಲು ಹೋಗುತ್ತದೆ. ನಾರು ಉಳಿದ ಅಡಿಕೆ ಮತ್ತು ಒಡೆದ ಅಥವಾ ಕೊಳೆತ ಅಡಿಕೆ ಕೆಲಸಗಾರರು ಅಥವಾ ಖರೀದಿದಾರರನ್ನು ತಲುಪುವ ಮೊದಲೇ ಬೇರೆಯಾಗುತ್ತವೆ.",
+        points: [
+          "ಕೆಲವು ಮಾದರಿಗಳನ್ನಲ್ಲ, ಪ್ರತಿಯೊಂದು ಅಡಿಕೆಯನ್ನೂ ಪರಿಶೀಲಿಸುತ್ತದೆ",
+          "ಸುಲಿದ ನಂತರ ಕೈಯಿಂದ ಪರಿಶೀಲಿಸುವ ಕೆಲಸ ಕಡಿಮೆ",
+          "ಕರ್ನಾಟಕದ ಸಂಸ್ಕರಣೆದಾರರೊಂದಿಗೆ ತಯಾರಿಸಲಾಗುತ್ತಿದೆ",
+        ],
+        cta: "ವಿಂಗಡಣೆ ಯಂತ್ರ ನೋಡಿ (English)",
       },
     },
   },
@@ -149,13 +181,13 @@ const COPY = {
   en: {
     heading: "What we build",
     intro:
-      "Banas Intelligence is free and live today. Grading, dehusking and the farm manager robot follow, one at a time. Join the waitlist for the ones you want.",
+      "Banas Intelligence is free and live today. The areca sorter is our first machine, then grading, dehusking and the farm manager robot, one at a time. Join the waitlist for the ones you want.",
     sources: "Sources it reads",
   },
   kn: {
     heading: "ನಾವು ತಯಾರಿಸುವುದು",
     intro:
-      "Banas Intelligence ಇಂದೇ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿದೆ. ಗ್ರೇಡಿಂಗ್, ಸುಲಿಯುವ ಯಂತ್ರ ಮತ್ತು ತೋಟ ನಿರ್ವಹಣೆಯ ರೋಬೋಟ್ ಒಂದರ ನಂತರ ಒಂದು ಬರಲಿವೆ. ನಿಮಗೆ ಬೇಕಾದುದರ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ.",
+      "Banas Intelligence ಇಂದೇ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿದೆ. ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ ಅಡಿಕೆ ವಿಂಗಡಣೆ ಯಂತ್ರ. ನಂತರ ಗ್ರೇಡಿಂಗ್, ಸುಲಿಯುವ ಯಂತ್ರ ಮತ್ತು ತೋಟ ನಿರ್ವಹಣೆಯ ರೋಬೋಟ್ ಒಂದರ ನಂತರ ಒಂದು ಬರಲಿವೆ. ನಿಮಗೆ ಬೇಕಾದುದರ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ.",
     sources: "ಇದು ಗಮನಿಸುವ ಮಾಹಿತಿ",
   },
 };
@@ -177,7 +209,7 @@ const Products: React.FC<{ lang?: Lang }> = ({ lang = "en" }) => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-10">
-            {products.map(({ icon: Icon, name, href, external, copy }) => {
+            {products.map(({ icon: Icon, name, href, external, englishOnly, copy }) => {
               const { tag, tagline, body, signals, points, cta } = copy[lang];
               return (
                 <div key={name} className="card p-8 flex flex-col bg-background">
@@ -235,7 +267,7 @@ const Products: React.FC<{ lang?: Lang }> = ({ lang = "en" }) => {
                     </a>
                   ) : (
                     <Link
-                      href={localPath(lang, href)}
+                      href={englishOnly ? href : localPath(lang, href)}
                       className="mt-auto inline-flex items-center gap-2 text-primary font-medium font-inter hover:gap-3 transition-all duration-200 w-fit"
                     >
                       {cta}
