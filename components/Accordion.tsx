@@ -15,21 +15,21 @@ const AccordionItem: React.FC<AccordionItemProps> = ({ title, content, isOpen, t
   return (
     <div className="mb-4">
       <div className="w-full rounded-card overflow-hidden bg-surface border border-border">
-        <button className="w-full text-left p-4 flex justify-between items-center" onClick={toggleOpen}>
+        <button
+          className="w-full text-left p-4 flex justify-between items-center"
+          onClick={toggleOpen}
+          aria-expanded={isOpen}
+        >
           <span className="text-lg font-semibold text-body-text font-sora">{title}</span>
           <span className={`transform transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}>
             <FaChevronDown className="text-xl text-muted-text" />
           </span>
         </button>
-        <div
-          className={`overflow-hidden transition-[max-height] duration-300 ease-in-out ${
-            isOpen ? "max-h-[2000px]" : "max-h-0"
-          }`}
-        >
+        {isOpen && (
           <div className="p-4 pt-0">
             <div className="text-muted-text font-light font-inter">{content}</div>
           </div>
-        </div>
+        )}
       </div>
     </div>
   );
@@ -44,11 +44,18 @@ interface AccordionProps {
   items?: { title: string; content: React.ReactNode }[];
 }
 
+// Every answer starts open, so search engines and AI answer engines read the
+// full FAQ as visible text. Visitors can still fold an item away.
 const Accordion: React.FC<AccordionProps> = ({ items = defaultAccordionItems }) => {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [closed, setClosed] = useState<Set<number>>(() => new Set());
 
   const toggleItem = (index: number) => {
-    setOpenIndex(openIndex === index ? null : index);
+    setClosed((prev) => {
+      const next = new Set(prev);
+      if (next.has(index)) next.delete(index);
+      else next.add(index);
+      return next;
+    });
   };
 
   return (
@@ -58,7 +65,7 @@ const Accordion: React.FC<AccordionProps> = ({ items = defaultAccordionItems }) 
           key={index}
           title={item.title}
           content={item.content}
-          isOpen={openIndex === index}
+          isOpen={!closed.has(index)}
           toggleOpen={() => toggleItem(index)}
         />
       ))}

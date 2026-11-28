@@ -9,6 +9,7 @@ const COPY = {
     location: "Rooted in farming. Operating between Dublin and Karnataka (Bengaluru).",
     home: "Home",
     ecosystem: "Ecosystem",
+    sorter: "Areca Sorter",
     community: "Community",
     contact: "Contact",
     rights: "All rights reserved.",
@@ -18,6 +19,7 @@ const COPY = {
     location: "ಕೃಷಿಯಲ್ಲಿ ಬೇರೂರಿದ ಸಂಸ್ಥೆ. ಡಬ್ಲಿನ್ ಮತ್ತು ಕರ್ನಾಟಕದಿಂದ (ಬೆಂಗಳೂರು) ಕೆಲಸ ಮಾಡುತ್ತೇವೆ.",
     home: "ಮುಖಪುಟ",
     ecosystem: "ಉತ್ಪನ್ನಗಳು",
+    sorter: "ವಿಂಗಡಣೆ ಯಂತ್ರ",
     community: "ಸಮುದಾಯ",
     contact: "ಸಂಪರ್ಕ",
     rights: "ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
@@ -45,6 +47,9 @@ const Footer = ({ lang = "en" }: { lang?: Lang }) => {
             </Link>
             <Link href={localPath(lang, "/#ecosystem")} className="hover:text-primary transition-colors text-sm">
               {t.ecosystem}
+            </Link>
+            <Link href="/areca-sorter" className="hover:text-primary transition-colors text-sm">
+              {t.sorter}
             </Link>
             <a href="https://banas-intel-api-1083326444190.asia-south1.run.app/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-sm">
               Banas Intelligence

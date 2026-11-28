@@ -1,11 +1,12 @@
 # Banas AI
 
-> Banas AI is a family agri-tech company working between Dublin, Ireland and Karnataka, India. It runs Banas Intelligence, a free forecasting tool for the arecanut community that blends weather, market arrivals, news, policy and price trends into one forecast. It is also building a physical AI ecosystem for farms and processing lines: Banas Grading (pilots open with growers, packers and processors in Ireland, the UK and India), Banas Dehusking for arecanut processors (in development) and the Banas Farm Manager robot (coming later). Each physical AI product has a waitlist.
+> Banas AI (Banas Intelligence Private Limited, Karnataka, India) is a family agri-tech company working between Dublin, Ireland and Karnataka, India. It runs Banas Intelligence, a free forecasting tool for the arecanut community that blends weather, market arrivals, news, policy and price trends into one forecast. It also builds physical AI for food and agriculture. Its first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut right after dehusking: clean nuts go on to boiling, nuts with fibre left on go to peeling, and cracked or rotten nuts come off (in development with processors in Karnataka, waitlist open). Other products: Banas Grading (pilots open with growers, packers and processors in Ireland, the UK and India), Banas Dehusking for arecanut processors (in development) and the Banas Farm Manager robot (coming later). Each physical AI product has a waitlist.
 
 Contact: contact@banas-ai.com
 
 ## Key pages
 - [Home](https://www.banas-ai.com/): Banas Intelligence and the physical AI ecosystem
+- [Banas Areca Sorter](https://www.banas-ai.com/areca-sorter): AI sorter for fresh arecanut after dehusking
 - [Join the waitlist](https://www.banas-ai.com/contact)
 - [Blog](https://www.banas-ai.com/blog): market updates, crop care tips and farming news for growers
 - [WhatsApp community](https://chat.whatsapp.com/GAuaa0HqSunK6XFjJfhA2u): free growers' community

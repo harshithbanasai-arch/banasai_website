@@ -21,6 +21,11 @@ type Status = "idle" | "posted" | "email";
 // `value` is what lands in the email, so it stays in English for both languages.
 const INTERESTS = [
   {
+    key: "sorter",
+    value: "Waitlist: Banas Areca Sorter",
+    label: { en: "Waitlist: Banas Areca Sorter (fresh arecanut)", kn: "ಕಾಯುವ ಪಟ್ಟಿ: Banas Areca Sorter (ಹಸಿ ಅಡಿಕೆ)" },
+  },
+  {
     key: "grading",
     value: "Waitlist: Banas Grading",
     label: { en: "Waitlist: Banas Grading (produce lines)", kn: "ಕಾಯುವ ಪಟ್ಟಿ: Banas Grading (ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳು)" },
