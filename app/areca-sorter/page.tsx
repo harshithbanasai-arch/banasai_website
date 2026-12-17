@@ -112,7 +112,33 @@ export default function ArecaSorterPage() {
           </div>
         </section>
 
-        <section id="faq" className="section-padding bg-background">
+        <section className="section-padding bg-background">
+          <div className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-10 px-5 sm:px-8 md:grid-cols-2">
+            <div>
+              <h2 className="font-sora text-3xl font-semibold text-body-text">Where it fits</h2>
+              <p className="mt-4 text-lg font-light leading-relaxed text-muted-text">
+                The sorter sits right after your dehusker. Today nuts and husk come out together and workers pick
+                through them by hand. With the sorter, clean nuts move on to boiling and only the nuts that need
+                peeling reach your workers.
+              </p>
+            </div>
+            <figure>
+              <Image
+                src="/images/areca-dehusker-output.jpg"
+                alt="Fresh arecanut and husk coming out of a dehusker"
+                width={1200}
+                height={1200}
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="w-full h-auto max-h-[460px] object-cover rounded-card"
+              />
+              <figcaption className="mt-3 text-sm text-muted-text">
+                Nuts and husk straight off a dehusker.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="faq" className="section-padding bg-surface">
           <div className="mx-auto max-w-3xl px-5 sm:px-8">
             <h2 className="font-sora text-3xl font-semibold text-body-text">Common questions</h2>
             <dl className="mt-8 space-y-6">

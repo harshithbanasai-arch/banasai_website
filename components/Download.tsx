@@ -8,14 +8,14 @@ const INTEL_URL = "https://banas-intel-api-1083326444190.asia-south1.run.app/";
 const COPY = {
   en: {
     heading: "Work with us",
-    body: "Join the waitlist for the areca sorter or grading, start using Banas Intelligence free today, or join our growers' community on WhatsApp.",
+    body: "Join the waitlist for the areca sorter, start using Banas Intelligence free today, or join our growers' community on WhatsApp.",
     waitlist: "Join the Waitlist",
     useIntel: "Use Banas Intelligence free",
     community: "Join the WhatsApp community",
   },
   kn: {
     heading: "ನಮ್ಮೊಂದಿಗೆ ಕೈಜೋಡಿಸಿ",
-    body: "ಅಡಿಕೆ ವಿಂಗಡಣೆ ಯಂತ್ರ ಅಥವಾ ಗ್ರೇಡಿಂಗ್‌ನ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ, ಇಂದೇ Banas Intelligence ಉಚಿತವಾಗಿ ಬಳಸಿ, ಅಥವಾ WhatsApp ನಲ್ಲಿ ನಮ್ಮ ಬೆಳೆಗಾರರ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ.",
+    body: "ಅಡಿಕೆ ವಿಂಗಡಣೆ ಯಂತ್ರದ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ, ಇಂದೇ Banas Intelligence ಉಚಿತವಾಗಿ ಬಳಸಿ, ಅಥವಾ WhatsApp ನಲ್ಲಿ ನಮ್ಮ ಬೆಳೆಗಾರರ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ.",
     waitlist: "ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",
     useIntel: "Banas Intelligence ಉಚಿತವಾಗಿ ಬಳಸಿ",
     community: "WhatsApp ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ",

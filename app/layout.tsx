@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | Banas AI",
   },
   description:
-    "Free arecanut market forecasts with Banas Intelligence, plus an AI sorter for fresh arecanut and grading for produce lines.",
+    "Free arecanut market forecasts with Banas Intelligence, plus an AI sorter for fresh arecanut.",
   applicationName: "Banas AI",
   authors: [{ name: "Banas AI" }],
   creator: "Banas AI",
@@ -28,9 +28,6 @@ export const metadata: Metadata = {
     "free arecanut market intelligence",
     "arecanut sorting machine",
     "fresh arecanut sorter",
-    "AI produce grading",
-    "mushroom grading",
-    "arecanut grading",
     "physical AI agriculture",
   ],
   alternates: { canonical: "/" },
@@ -84,16 +81,15 @@ const organizationJsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}/banas_logo.jpg`,
   description:
-    "Banas AI runs Banas Intelligence, a free agentic forecasting tool for the arecanut community, and is building physical AI for food and agriculture. Its first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development). Next comes Banas Grading for produce lines (pilots with growers, packers and processors in Ireland, the UK and India).",
+    "Banas AI runs Banas Intelligence, a free agentic forecasting tool for the arecanut community, and is building physical AI for food and agriculture. Its first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development).",
   email: "contact@banas-ai.com",
   address: { "@type": "PostalAddress", addressRegion: "Karnataka", addressCountry: "IN" },
   knowsAbout: [
     "Arecanut sorting",
     "Arecanut market forecasting",
-    "Produce grading",
     "Physical AI",
   ],
-  areaServed: ["IE", "GB", "IN"],
+  areaServed: ["IN"],
   sameAs: ["https://www.linkedin.com/company/banasai/", "https://x.com/banas_ai"],
 };
 

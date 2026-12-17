@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { FaBrain, FaCamera, FaArrowRight, FaFilter } from "react-icons/fa";
+import { FaBrain, FaArrowRight, FaFilter } from "react-icons/fa";
 import { type Lang, localPath } from "./i18n";
 
 // For now the live product is the Cloud Run deployment; switch to https://intel.banas-ai.com/ when live.
@@ -23,7 +23,7 @@ type Product = {
   external?: boolean;
   // English-only page: link to it as is from the Kannada homepage too.
   englishOnly?: boolean;
-  image?: { src: string; width: number; height: number; alt: Record<Lang, string> };
+  image?: { src: string; width: number; height: number; contain?: boolean; alt: Record<Lang, string> };
   copy: Record<Lang, ProductCopy>;
 };
 
@@ -33,6 +33,16 @@ const products: Product[] = [
     name: "Banas Intelligence",
     href: INTEL_URL,
     external: true,
+    image: {
+      src: "/images/intel-forecast-chart.svg",
+      width: 1100,
+      height: 450,
+      contain: true,
+      alt: {
+        en: "Arecanut price chart with a forecast line and its likely range",
+        kn: "ಮುನ್ಸೂಚನೆ ಮತ್ತು ಸಂಭವನೀಯ ವ್ಯಾಪ್ತಿಯೊಂದಿಗೆ ಅಡಿಕೆ ಬೆಲೆಯ ಚಾರ್ಟ್",
+      },
+    },
     copy: {
       en: {
         tag: "Free · Live",
@@ -99,48 +109,19 @@ const products: Product[] = [
       },
     },
   },
-  {
-    icon: FaCamera,
-    name: "Banas Grading",
-    href: "/contact?interest=grading",
-    copy: {
-      en: {
-        tag: "Pilots open",
-        tagline: "AI grading for produce lines",
-        body: "Grades every item on your line the same way, every shift. Built first for mushroom growers, produce packers and arecanut processors.",
-        points: [
-          "Every item checked, not a sample",
-          "A clear quality record for each lot",
-          "Early pilots with a small group of growers and processors",
-        ],
-        cta: "Join the grading waitlist",
-      },
-      kn: {
-        tag: "ಪೈಲಟ್ ಆರಂಭ",
-        tagline: "ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳಿಗೆ AI ಗ್ರೇಡಿಂಗ್",
-        body: "ನಿಮ್ಮ ಲೈನ್‌ನಲ್ಲಿ ಬರುವ ಪ್ರತಿಯೊಂದನ್ನೂ ಪ್ರತಿ ಪಾಳಿಯಲ್ಲೂ ಒಂದೇ ರೀತಿ ಗ್ರೇಡ್ ಮಾಡುತ್ತದೆ. ಮೊದಲು ಅಣಬೆ ಬೆಳೆಗಾರರು, ತಾಜಾ ಉತ್ಪನ್ನ ಪ್ಯಾಕರ್‌ಗಳು ಮತ್ತು ಅಡಿಕೆ ಸಂಸ್ಕರಣೆದಾರರಿಗಾಗಿ.",
-        points: [
-          "ಕೆಲವು ಮಾದರಿಗಳನ್ನಲ್ಲ, ಪ್ರತಿಯೊಂದನ್ನೂ ಪರಿಶೀಲಿಸುತ್ತದೆ",
-          "ಪ್ರತಿ ಲಾಟ್‌ಗೂ ಸ್ಪಷ್ಟ ಗುಣಮಟ್ಟದ ದಾಖಲೆ",
-          "ಕೆಲವು ಬೆಳೆಗಾರರು ಮತ್ತು ಸಂಸ್ಕರಣೆದಾರರೊಂದಿಗೆ ಆರಂಭಿಕ ಪೈಲಟ್‌ಗಳು",
-        ],
-        cta: "ಗ್ರೇಡಿಂಗ್ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",
-      },
-    },
-  },
 ];
 
 const COPY = {
   en: {
     heading: "What we build",
     intro:
-      "Banas Intelligence is free and live today. Our first machine is an AI sorter for fresh arecanut, and grading for produce lines follows. Join the waitlist for the one you want.",
+      "Banas Intelligence is free and live today. Our first machine is an AI sorter for fresh arecanut, and its waitlist is open.",
     sources: "Sources it reads",
   },
   kn: {
     heading: "ನಾವು ತಯಾರಿಸುವುದು",
     intro:
-      "Banas Intelligence ಇಂದೇ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿದೆ. ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ, ನಂತರ ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳಿಗೆ ಗ್ರೇಡಿಂಗ್. ನಿಮಗೆ ಬೇಕಾದುದರ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ.",
+      "Banas Intelligence ಇಂದೇ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿದೆ. ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ, ಅದರ ಕಾಯುವ ಪಟ್ಟಿ ತೆರೆದಿದೆ.",
     sources: "ಇದು ಗಮನಿಸುವ ಮಾಹಿತಿ",
   },
 };
@@ -173,7 +154,7 @@ const Products: React.FC<{ lang?: Lang }> = ({ lang = "en" }) => {
                       width={image.width}
                       height={image.height}
                       sizes="(min-width: 1024px) 40vw, 100vw"
-                      className="mb-6 h-56 w-full rounded-card object-cover"
+                      className={`mb-6 h-56 w-full rounded-card ${image.contain ? "object-contain bg-surface border border-border" : "object-cover"}`}
                     />
                   )}
                   <div className="flex items-center justify-between mb-5">
