@@ -6,21 +6,6 @@ type FaqItem = { question: string; answer: string };
 // homepage, so the two never drift apart. faqKannada must follow the same order.
 export const faqItems: FaqItem[] = [
   {
-    question: "What is Banas Intelligence?",
-    answer:
-      "Banas Intelligence is a free forecasting tool for the arecanut community. It reads weather, water, market arrivals, news, policy, trade flows, price trends and seasonal cycles together and turns them into one forecast. It is live now and free to use.",
-  },
-  {
-    question: "Is Banas Intelligence really free?",
-    answer:
-      "Yes. It is free for farmers, traders and processors. We want to build a community around it and let that community decide which commodities we add next.",
-  },
-  {
-    question: "How do I join the Banas community?",
-    answer:
-      "Join our free WhatsApp community for arecanut growers. Members get market updates, crop care tips and news on government schemes, and can ask questions and help each other.",
-  },
-  {
     question: "What physical AI products are you building?",
     answer:
       "Our first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development).",
@@ -40,24 +25,24 @@ export const faqItems: FaqItem[] = [
     answer:
       "Our AI and software team is in Dublin, Ireland. Our field and hardware team is in Karnataka (Bengaluru), India.",
   },
+  {
+    question: "What is Banas Intelligence?",
+    answer:
+      "Banas Intelligence is a free forecasting tool for the arecanut community. It reads weather, water, market arrivals, news, policy, trade flows, price trends and seasonal cycles together and turns them into one forecast. It is live now and free to use.",
+  },
+  {
+    question: "Is Banas Intelligence really free?",
+    answer:
+      "Yes. It is free for farmers, traders and processors. We want to build a community around it and let that community decide which commodities we add next.",
+  },
+  {
+    question: "How do I join the Banas community?",
+    answer:
+      "Join our free WhatsApp community for arecanut growers. Members get market updates, crop care tips and news on government schemes, and can ask questions and help each other.",
+  },
 ];
 
 const faqKannada: FaqItem[] = [
-  {
-    question: "Banas Intelligence ಎಂದರೇನು?",
-    answer:
-      "Banas Intelligence ಅಡಿಕೆ ಸಮುದಾಯಕ್ಕಾಗಿ ಇರುವ ಉಚಿತ ಮುನ್ಸೂಚನೆ ಸೇವೆ. ಹವಾಮಾನ, ನೀರು, ಮಾರುಕಟ್ಟೆ ಆವಕ, ಸುದ್ದಿ, ಸರ್ಕಾರದ ನೀತಿ, ವ್ಯಾಪಾರ, ಬೆಲೆಯ ಏರಿಳಿತ ಮತ್ತು ಋತುಮಾನವನ್ನು ಒಟ್ಟಿಗೆ ಗಮನಿಸಿ ಒಂದೇ ಮುನ್ಸೂಚನೆ ನೀಡುತ್ತದೆ. ಇದು ಈಗ ಲಭ್ಯವಿದೆ ಮತ್ತು ಬಳಕೆ ಉಚಿತ.",
-  },
-  {
-    question: "Banas Intelligence ನಿಜವಾಗಿಯೂ ಉಚಿತವೇ?",
-    answer:
-      "ಹೌದು. ರೈತರು, ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಸಂಸ್ಕರಣೆದಾರರಿಗೆ ಇದು ಉಚಿತ. ಇದರ ಸುತ್ತ ಒಂದು ಸಮುದಾಯವನ್ನು ಕಟ್ಟುವುದು ನಮ್ಮ ಉದ್ದೇಶ. ಮುಂದೆ ಯಾವ ಬೆಳೆಗಳನ್ನು ಸೇರಿಸಬೇಕು ಎಂಬುದನ್ನು ಆ ಸಮುದಾಯವೇ ನಿರ್ಧರಿಸುತ್ತದೆ.",
-  },
-  {
-    question: "Banas ಸಮುದಾಯಕ್ಕೆ ಹೇಗೆ ಸೇರುವುದು?",
-    answer:
-      "ಅಡಿಕೆ ಬೆಳೆಗಾರರ ನಮ್ಮ ಉಚಿತ WhatsApp ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ. ಸದಸ್ಯರಿಗೆ ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿ, ಬೆಳೆ ಆರೈಕೆಯ ಸಲಹೆಗಳು ಮತ್ತು ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಸುದ್ದಿ ಸಿಗುತ್ತದೆ. ಅಲ್ಲಿ ಪ್ರಶ್ನೆ ಕೇಳಬಹುದು ಮತ್ತು ಒಬ್ಬರಿಗೊಬ್ಬರು ಸಹಾಯ ಮಾಡಬಹುದು.",
-  },
   {
     question: "ನೀವು ಯಾವ ಯಂತ್ರಗಳನ್ನು ತಯಾರಿಸುತ್ತಿದ್ದೀರಿ?",
     answer:
@@ -77,6 +62,21 @@ const faqKannada: FaqItem[] = [
     question: "ನಿಮ್ಮ ತಂಡ ಎಲ್ಲಿದೆ?",
     answer:
       "ನಮ್ಮ AI ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ತಂಡ ಐರ್ಲೆಂಡ್‌ನ ಡಬ್ಲಿನ್‌ನಲ್ಲಿದೆ. ಕ್ಷೇತ್ರ ಮತ್ತು ಹಾರ್ಡ್‌ವೇರ್ ತಂಡ ಕರ್ನಾಟಕದಲ್ಲಿ (ಬೆಂಗಳೂರು) ಇದೆ.",
+  },
+  {
+    question: "Banas Intelligence ಎಂದರೇನು?",
+    answer:
+      "Banas Intelligence ಅಡಿಕೆ ಸಮುದಾಯಕ್ಕಾಗಿ ಇರುವ ಉಚಿತ ಮುನ್ಸೂಚನೆ ಸೇವೆ. ಹವಾಮಾನ, ನೀರು, ಮಾರುಕಟ್ಟೆ ಆವಕ, ಸುದ್ದಿ, ಸರ್ಕಾರದ ನೀತಿ, ವ್ಯಾಪಾರ, ಬೆಲೆಯ ಏರಿಳಿತ ಮತ್ತು ಋತುಮಾನವನ್ನು ಒಟ್ಟಿಗೆ ಗಮನಿಸಿ ಒಂದೇ ಮುನ್ಸೂಚನೆ ನೀಡುತ್ತದೆ. ಇದು ಈಗ ಲಭ್ಯವಿದೆ ಮತ್ತು ಬಳಕೆ ಉಚಿತ.",
+  },
+  {
+    question: "Banas Intelligence ನಿಜವಾಗಿಯೂ ಉಚಿತವೇ?",
+    answer:
+      "ಹೌದು. ರೈತರು, ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಸಂಸ್ಕರಣೆದಾರರಿಗೆ ಇದು ಉಚಿತ. ಇದರ ಸುತ್ತ ಒಂದು ಸಮುದಾಯವನ್ನು ಕಟ್ಟುವುದು ನಮ್ಮ ಉದ್ದೇಶ. ಮುಂದೆ ಯಾವ ಬೆಳೆಗಳನ್ನು ಸೇರಿಸಬೇಕು ಎಂಬುದನ್ನು ಆ ಸಮುದಾಯವೇ ನಿರ್ಧರಿಸುತ್ತದೆ.",
+  },
+  {
+    question: "Banas ಸಮುದಾಯಕ್ಕೆ ಹೇಗೆ ಸೇರುವುದು?",
+    answer:
+      "ಅಡಿಕೆ ಬೆಳೆಗಾರರ ನಮ್ಮ ಉಚಿತ WhatsApp ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ. ಸದಸ್ಯರಿಗೆ ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿ, ಬೆಳೆ ಆರೈಕೆಯ ಸಲಹೆಗಳು ಮತ್ತು ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಸುದ್ದಿ ಸಿಗುತ್ತದೆ. ಅಲ್ಲಿ ಪ್ರಶ್ನೆ ಕೇಳಬಹುದು ಮತ್ತು ಒಬ್ಬರಿಗೊಬ್ಬರು ಸಹಾಯ ಮಾಡಬಹುದು.",
   },
 ];
 
