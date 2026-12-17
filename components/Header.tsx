@@ -65,7 +65,7 @@ export default function Header({ lang = "en", switchHref }: HeaderProps) {
               </Link>
             </li>
             <li>
-              <Link href="/areca-sorter" className={navLink}>
+              <Link href={localPath(lang, "/areca-sorter")} className={navLink}>
                 {t.sorter}
               </Link>
             </li>

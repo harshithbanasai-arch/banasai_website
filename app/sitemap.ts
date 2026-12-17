@@ -15,7 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${base}/areca-sorter`,
-      lastModified: new Date("2026-11-28"),
+      lastModified: new Date("2026-12-17"),
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -30,6 +30,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.9,
+    },
+    {
+      url: `${base}/kn/areca-sorter`,
+      lastModified: new Date("2026-12-17"),
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
     {
       url: `${base}/kn/contact`,

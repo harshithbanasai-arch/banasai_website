@@ -86,7 +86,7 @@ const COPY = {
     heroBody:
       "ಸಂಸ್ಕರಣಾ ಲೈನ್‌ನಲ್ಲಿ ಸಾಗುವ ಪ್ರತಿಯೊಂದನ್ನೂ ಪರಿಶೀಲಿಸಿ ವಿಂಗಡಿಸುವ ಯಂತ್ರಗಳನ್ನು ನಾವು ತಯಾರಿಸುತ್ತೇವೆ. ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ ಸುಲಿದ ತಕ್ಷಣ ಹಸಿ ಅಡಿಕೆಯನ್ನು ವಿಂಗಡಿಸುತ್ತದೆ.",
     heroWaitlist: "ವಿಂಗಡಣೆ ಯಂತ್ರದ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",
-    heroSorter: "Areca Sorter ನೋಡಿ (English)",
+    heroSorter: "ವಿಂಗಡಣೆ ಯಂತ್ರ ನೋಡಿ",
     heroNote: "NVIDIA Inception ಸದಸ್ಯ",
     heroImageAlt: "ನಾರು ಉಳಿದ ಹಸಿ ಅಡಿಕೆ ಮತ್ತು ಸ್ವಚ್ಛ ಅಡಿಕೆ",
 
@@ -112,7 +112,7 @@ const COPY = {
       "ಮೂರು ಸ್ಪಷ್ಟ ವಿಭಾಗಗಳು: ಸ್ವಚ್ಛ, ಸುಲಿಯಲು, ತಿರಸ್ಕೃತ",
     ],
     productStatus: "ತಯಾರಿಯಲ್ಲಿದೆ · ಕಾಯುವ ಪಟ್ಟಿ ತೆರೆದಿದೆ",
-    productCta: "ವಿಂಗಡಣೆ ಯಂತ್ರ ನೋಡಿ (English)",
+    productCta: "ವಿಂಗಡಣೆ ಯಂತ್ರದ ಬಗ್ಗೆ ಇನ್ನಷ್ಟು",
     productImageAlt: "ಸುಲಿದ ನಂತರ ನಾರು ಉಳಿದ ಹಸಿ ಅಡಿಕೆ",
 
     approachEyebrow: "ನಾವು ಹೇಗೆ ತಯಾರಿಸುತ್ತೇವೆ",
@@ -120,7 +120,7 @@ const COPY = {
     approach: [
       { title: "ನಿಜವಾದ ಲೈನ್‌ನ ಮಾಹಿತಿ", body: "ನಮ್ಮ ಮಾಹಿತಿಯನ್ನು ಲ್ಯಾಬ್‌ನಲ್ಲಲ್ಲ, ಕರ್ನಾಟಕದ ಕೆಲಸ ಮಾಡುತ್ತಿರುವ ಸಂಸ್ಕರಣಾ ಲೈನ್‌ಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸುತ್ತೇವೆ." },
       { title: "ಸಂಸ್ಕರಣೆದಾರರೊಂದಿಗೆ", body: "ಪ್ರತಿ ಯಂತ್ರವನ್ನು ಅದನ್ನು ಪ್ರತಿದಿನ ನಡೆಸುವ ಸಂಸ್ಕರಣೆದಾರರೊಂದಿಗೆ ರೂಪಿಸುತ್ತೇವೆ." },
-      { title: "ಘಟಕದ ನೆಲಕ್ಕಾಗಿ", body: "ಧೂಳು, ಬಿಸಿಲು, ಸಿಪ್ಪೆ ಮತ್ತು ದೀರ್ಘ ಕೊಯ್ಲಿನ ಪಾಳಿಗಳಿಗೆ ತಯಾರಿಸಲಾಗಿದೆ." },
+      { title: "ಘಟಕದ ನಿಜ ಪರಿಸ್ಥಿತಿಗೆ", body: "ಧೂಳು, ಬಿಸಿಲು, ಸಿಪ್ಪೆ ಮತ್ತು ದೀರ್ಘ ಕೊಯ್ಲಿನ ಪಾಳಿಗಳಿಗೆ ತಯಾರಿಸಲಾಗಿದೆ." },
     ],
 
     roadmapEyebrow: "ನಮ್ಮ ಮುಂದಿನ ಹಾದಿ",
@@ -192,7 +192,7 @@ export function HomeHero({ lang }: { lang: Lang }) {
             {t.heroWaitlist}
           </Link>
           <Link
-            href="/areca-sorter"
+            href={localPath(lang, "/areca-sorter")}
             className="inline-flex items-center gap-2 rounded-full border border-white/40 px-7 py-3.5 font-inter font-medium text-white backdrop-blur transition-colors hover:border-white hover:bg-white/10"
           >
             {t.heroSorter}
@@ -251,7 +251,7 @@ export function HomeProduct({ lang }: { lang: Lang }) {
             ))}
           </ul>
           <Link
-            href="/areca-sorter"
+            href={localPath(lang, "/areca-sorter")}
             className="mt-10 inline-flex w-fit items-center gap-2 font-inter font-medium text-green-accent transition-all duration-200 hover:gap-3"
           >
             {t.productCta}
