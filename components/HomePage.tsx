@@ -1,11 +1,11 @@
 import Header from "components/Header";
-import Section from "components/Section";
 import Footer from "components/Footer";
 import Accordion from "components/Accordion";
 import {
   HomeHero,
   HomeProblem,
   HomeProduct,
+  HomeStrip,
   HomeApproach,
   HomeIntel,
   HomeTeam,
@@ -58,26 +58,21 @@ export default function HomePage({ lang, switchHref }: HomePageProps) {
         <HomeHero lang={lang} />
         <HomeProblem lang={lang} />
         <HomeProduct lang={lang} />
+        <HomeStrip lang={lang} />
         <HomeApproach lang={lang} />
-        <HomeIntel lang={lang} />
         <HomeTeam lang={lang} />
-        <Section
-          leftHalf={
+        <HomeIntel lang={lang} />
+        <section id="faq" className="bg-surface py-24 md:py-32">
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-[2fr_3fr]">
+            <div>
+              <h2 className="font-sora text-3xl font-semibold text-body-text sm:text-4xl">{t.faqHeading}</h2>
+              <p className="mt-4 font-inter text-lg font-light text-muted-text">{t.faqIntro}</p>
+            </div>
             <Accordion
               items={faq.map(({ question, answer }) => ({ title: question, content: <p>{answer}</p> }))}
             />
-          }
-          rightHalf={
-            <div className="flex flex-col justify-end">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-body-text mb-4 font-sora font-semibold">
-                {t.faqHeading}
-              </h2>
-              <p className="text-xl font-light text-muted-text font-inter">
-                {t.faqIntro}
-              </p>
-            </div>
-          }
-        />
+          </div>
+        </section>
         <HomeCta lang={lang} />
       </main>
       <Footer lang={lang} />

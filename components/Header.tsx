@@ -1,6 +1,5 @@
 import Link from "next/link";
 import Image from "next/image";
-import { WHATSAPP_COMMUNITY_URL } from "./community";
 import { type Lang, localPath } from "./i18n";
 
 const COPY = {
@@ -12,7 +11,7 @@ const COPY = {
     blog: "Blog",
     community: "Community",
     contact: "Contact",
-    cta: "Register Interest",
+    cta: "Join the waitlist",
     switchLabel: "ಕನ್ನಡ",
     switchAria: "ಕನ್ನಡದಲ್ಲಿ ಓದಿ",
   },
@@ -24,14 +23,14 @@ const COPY = {
     blog: "ಬ್ಲಾಗ್",
     community: "ಸಮುದಾಯ",
     contact: "ಸಂಪರ್ಕ",
-    cta: "ಆಸಕ್ತಿ ನೋಂದಾಯಿಸಿ",
+    cta: "ಕಾಯುವ ಪಟ್ಟಿ",
     switchLabel: "English",
     switchAria: "Read in English",
   },
 };
 
 const navLink =
-  "text-sm text-body-text px-4 py-2 rounded-button hover:bg-background transition-colors font-inter";
+  "hidden lg:inline-block text-sm text-body-text px-4 py-2 rounded-button hover:bg-background transition-colors font-inter";
 
 interface HeaderProps {
   lang?: Lang;
@@ -44,8 +43,8 @@ export default function Header({ lang = "en", switchHref }: HeaderProps) {
   const otherHome = lang === "en" ? localPath("kn", "/") : "/";
 
   return (
-    <header className="bg-white border-b border-border sticky top-0 z-50">
-      <div className="container mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-y-3">
+    <header className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
         <div className="flex items-center">
           <Link href={localPath(lang, "/")} aria-label="Banas AI home">
             <Image
@@ -54,25 +53,15 @@ export default function Header({ lang = "en", switchHref }: HeaderProps) {
               width={180}
               height={60}
               priority
-              className="h-14 w-auto object-contain"
+              className="h-11 w-auto object-contain"
             />
           </Link>
         </div>
-        <nav className="flex flex-wrap items-center justify-center gap-y-2">
-          <ul className="flex flex-wrap justify-center space-x-1 mr-4">
-            <li>
-              <Link href={localPath(lang, "/")} className={navLink}>
-                {t.home}
-              </Link>
-            </li>
+        <nav className="flex items-center gap-2">
+          <ul className="mr-2 flex items-center">
             <li>
               <Link href={localPath(lang, "/#about")} className={navLink}>
                 {t.about}
-              </Link>
-            </li>
-            <li>
-              <Link href={localPath(lang, "/#ecosystem")} className={navLink}>
-                {t.ecosystem}
               </Link>
             </li>
             <li>
@@ -96,16 +85,6 @@ export default function Header({ lang = "en", switchHref }: HeaderProps) {
               </a>
             </li>
             <li>
-              <a
-                href={WHATSAPP_COMMUNITY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={navLink}
-              >
-                {t.community}
-              </a>
-            </li>
-            <li>
               <Link href={localPath(lang, "/contact")} className={navLink}>
                 {t.contact}
               </Link>
@@ -116,13 +95,13 @@ export default function Header({ lang = "en", switchHref }: HeaderProps) {
                 hrefLang={lang === "en" ? "kn" : "en"}
                 lang={lang === "en" ? "kn" : "en"}
                 aria-label={t.switchAria}
-                className={`${navLink} font-medium text-primary`}
+                className="rounded-button px-3 py-2 font-inter text-sm font-medium text-primary transition-colors hover:bg-background"
               >
                 {t.switchLabel}
               </Link>
             </li>
           </ul>
-          <Link href={localPath(lang, "/contact")} className="btn-primary text-sm px-5 py-2.5">
+          <Link href={localPath(lang, "/contact?interest=sorter")} className="whitespace-nowrap rounded-full bg-primary px-5 py-2.5 font-inter text-sm font-medium text-white transition-colors hover:bg-primary-hover">
             {t.cta}
           </Link>
         </nav>
