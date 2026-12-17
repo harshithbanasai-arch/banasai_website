@@ -5,7 +5,6 @@ import {
   HomeHero,
   HomeProblem,
   HomeProduct,
-  HomeStrip,
   HomeApproach,
   HomeIntel,
   HomeTeam,
@@ -58,7 +57,6 @@ export default function HomePage({ lang, switchHref }: HomePageProps) {
         <HomeHero lang={lang} />
         <HomeProblem lang={lang} />
         <HomeProduct lang={lang} />
-        <HomeStrip lang={lang} />
         <HomeApproach lang={lang} />
         <HomeTeam lang={lang} />
         <HomeIntel lang={lang} />

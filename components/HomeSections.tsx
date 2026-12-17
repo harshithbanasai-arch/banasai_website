@@ -24,7 +24,6 @@ const COPY = {
 
     statementLead: "After dehusking, every fresh arecanut is still checked by hand, nut by nut, all shift long.",
     statementPunch: "We are building the machine that does it for you.",
-    strip: ["Fibre left on after dehusking", "Sorting by hand today", "Fibre nuts next to clean nuts"],
     problemEyebrow: "The problem",
     problemTitle: "Food lines still run on human eyes",
     problemBody:
@@ -42,7 +41,7 @@ const COPY = {
     productPoints: ["Every nut checked, not a sample", "Less hand inspection after the dehusker", "Three clear streams: clean, peel, reject"],
     productStatus: "In development · Waitlist open",
     productCta: "See the Areca Sorter",
-    productImageAlt: "Fresh arecanut and husk coming out of a dehusker",
+    productImageAlt: "A fresh arecanut with fibre still on after dehusking",
 
     approachEyebrow: "How we build",
     approachTitle: "Built on real lines, with the people who run them",
@@ -93,7 +92,6 @@ const COPY = {
 
     statementLead: "ಸುಲಿದ ನಂತರ ಪ್ರತಿಯೊಂದು ಹಸಿ ಅಡಿಕೆಯನ್ನೂ ಇಂದಿಗೂ ಇಡೀ ಪಾಳಿಯಲ್ಲಿ ಒಂದೊಂದಾಗಿ ಕೈಯಿಂದ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ.",
     statementPunch: "ಆ ಕೆಲಸವನ್ನು ನಿಮಗಾಗಿ ಮಾಡುವ ಯಂತ್ರವನ್ನು ನಾವು ತಯಾರಿಸುತ್ತಿದ್ದೇವೆ.",
-    strip: ["ಸುಲಿದ ನಂತರ ನಾರು ಉಳಿದ ಅಡಿಕೆ", "ಇಂದು ಕೈಯಿಂದ ವಿಂಗಡಣೆ", "ನಾರು ಉಳಿದ ಮತ್ತು ಸ್ವಚ್ಛ ಅಡಿಕೆ"],
     problemEyebrow: "ಸಮಸ್ಯೆ",
     problemTitle: "ಆಹಾರ ಲೈನ್‌ಗಳು ಇನ್ನೂ ಮನುಷ್ಯರ ಕಣ್ಣಿನ ಮೇಲೆ ನಡೆಯುತ್ತಿವೆ",
     problemBody:
@@ -115,7 +113,7 @@ const COPY = {
     ],
     productStatus: "ತಯಾರಿಯಲ್ಲಿದೆ · ಕಾಯುವ ಪಟ್ಟಿ ತೆರೆದಿದೆ",
     productCta: "ವಿಂಗಡಣೆ ಯಂತ್ರ ನೋಡಿ (English)",
-    productImageAlt: "ಸುಲಿಯುವ ಯಂತ್ರದಿಂದ ಹೊರಬರುತ್ತಿರುವ ಹಸಿ ಅಡಿಕೆ ಮತ್ತು ಸಿಪ್ಪೆ",
+    productImageAlt: "ಸುಲಿದ ನಂತರ ನಾರು ಉಳಿದ ಹಸಿ ಅಡಿಕೆ",
 
     approachEyebrow: "ನಾವು ಹೇಗೆ ತಯಾರಿಸುತ್ತೇವೆ",
     approachTitle: "ನಿಜವಾದ ಲೈನ್‌ಗಳಲ್ಲಿ, ಅವುಗಳನ್ನು ನಡೆಸುವವರೊಂದಿಗೆ",
@@ -233,7 +231,7 @@ export function HomeProduct({ lang }: { lang: Lang }) {
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="relative min-h-[420px] lg:min-h-[680px]">
           <Image
-            src="/images/areca-dehusker-output.jpg"
+            src="/images/areca-fibre-nut.jpg"
             alt={t.productImageAlt}
             fill
             sizes="(min-width: 1024px) 50vw, 100vw"
@@ -261,34 +259,6 @@ export function HomeProduct({ lang }: { lang: Lang }) {
           </Link>
         </div>
       </div>
-    </section>
-  );
-}
-
-const STRIP = [
-  { src: "/images/areca-fibre-nut.jpg", w: 1080, h: 900 },
-  { src: "/images/areca-hand-sorting.jpg", w: 876, h: 720 },
-  { src: "/images/areca-fibre-vs-clean.jpg", w: 900, h: 1377 },
-];
-
-export function HomeStrip({ lang }: { lang: Lang }) {
-  const t = COPY[lang];
-  return (
-    <section className="grid grid-cols-1 sm:grid-cols-3">
-      {STRIP.map((img, i) => (
-        <figure key={img.src} className="group relative h-72 overflow-hidden sm:h-96">
-          <Image
-            src={img.src}
-            alt={t.strip[i]}
-            fill
-            sizes="(min-width: 640px) 33vw, 100vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-          <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-5 pb-4 pt-16 font-inter text-sm text-white">
-            {t.strip[i]}
-          </figcaption>
-        </figure>
-      ))}
     </section>
   );
 }
