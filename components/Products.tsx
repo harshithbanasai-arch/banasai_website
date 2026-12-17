@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
-import { FaBrain, FaCamera, FaCogs, FaRobot, FaArrowRight } from "react-icons/fa";
+import Image from "next/image";
+import { FaBrain, FaArrowRight, FaFilter } from "react-icons/fa";
 import { type Lang, localPath } from "./i18n";
 
 // For now the live product is the Cloud Run deployment; switch to https://intel.banas-ai.com/ when live.
@@ -20,6 +21,9 @@ type Product = {
   name: string;
   href: string;
   external?: boolean;
+  // English-only page: link to it as is from the Kannada homepage too.
+  englishOnly?: boolean;
+  image?: { src: string; width: number; height: number; contain?: boolean; alt: Record<Lang, string> };
   copy: Record<Lang, ProductCopy>;
 };
 
@@ -29,6 +33,16 @@ const products: Product[] = [
     name: "Banas Intelligence",
     href: INTEL_URL,
     external: true,
+    image: {
+      src: "/images/intel-price-chart.jpg",
+      width: 1400,
+      height: 567,
+      contain: true,
+      alt: {
+        en: "Banas Intelligence chart of arecanut prices against the 2-year normal",
+        kn: "2 ವರ್ಷದ ಸಾಮಾನ್ಯ ಮಟ್ಟದೊಂದಿಗೆ ಅಡಿಕೆ ಬೆಲೆಯ Banas Intelligence ಚಾರ್ಟ್",
+      },
+    },
     copy: {
       en: {
         tag: "Free · Live",
@@ -57,89 +71,41 @@ const products: Product[] = [
     },
   },
   {
-    icon: FaCamera,
-    name: "Banas Grading",
-    href: "/contact?interest=grading",
-    copy: {
-      en: {
-        tag: "Pilots open",
-        tagline: "AI grading for produce lines",
-        body: "Grades every item on your line the same way, every shift. Built first for mushroom growers, produce packers and arecanut processors.",
-        points: [
-          "Every item checked, not a sample",
-          "A clear quality record for each lot",
-          "Early pilots with a small group of growers and processors",
-        ],
-        cta: "Join the grading waitlist",
-      },
-      kn: {
-        tag: "ಪೈಲಟ್ ಆರಂಭ",
-        tagline: "ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳಿಗೆ AI ಗ್ರೇಡಿಂಗ್",
-        body: "ನಿಮ್ಮ ಲೈನ್‌ನಲ್ಲಿ ಬರುವ ಪ್ರತಿಯೊಂದನ್ನೂ ಪ್ರತಿ ಪಾಳಿಯಲ್ಲೂ ಒಂದೇ ರೀತಿ ಗ್ರೇಡ್ ಮಾಡುತ್ತದೆ. ಮೊದಲು ಅಣಬೆ ಬೆಳೆಗಾರರು, ತಾಜಾ ಉತ್ಪನ್ನ ಪ್ಯಾಕರ್‌ಗಳು ಮತ್ತು ಅಡಿಕೆ ಸಂಸ್ಕರಣೆದಾರರಿಗಾಗಿ.",
-        points: [
-          "ಕೆಲವು ಮಾದರಿಗಳನ್ನಲ್ಲ, ಪ್ರತಿಯೊಂದನ್ನೂ ಪರಿಶೀಲಿಸುತ್ತದೆ",
-          "ಪ್ರತಿ ಲಾಟ್‌ಗೂ ಸ್ಪಷ್ಟ ಗುಣಮಟ್ಟದ ದಾಖಲೆ",
-          "ಕೆಲವು ಬೆಳೆಗಾರರು ಮತ್ತು ಸಂಸ್ಕರಣೆದಾರರೊಂದಿಗೆ ಆರಂಭಿಕ ಪೈಲಟ್‌ಗಳು",
-        ],
-        cta: "ಗ್ರೇಡಿಂಗ್ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",
+    icon: FaFilter,
+    name: "Banas Areca Sorter",
+    href: "/areca-sorter",
+    englishOnly: true,
+    image: {
+      src: "/images/areca-fibre-vs-clean.jpg",
+      width: 900,
+      height: 1377,
+      alt: {
+        en: "Fresh arecanut with fibre left on, next to clean nuts",
+        kn: "ನಾರು ಉಳಿದ ಹಸಿ ಅಡಿಕೆ ಮತ್ತು ಸ್ವಚ್ಛ ಅಡಿಕೆ",
       },
     },
-  },
-  {
-    icon: FaCogs,
-    name: "Banas Dehusking",
-    href: "/contact?interest=dehusking",
     copy: {
       en: {
         tag: "In development",
-        tagline: "Clean nuts, without the damage",
-        body: "A machine for arecanut processors that takes the husk and fibre off without cracking or scuffing the nut, so more of every batch sells at the top grade.",
+        tagline: "AI sorter for fresh arecanut after dehusking",
+        body: "Clean nuts go straight on to boiling. Nuts with fibre left on, and cracked or rotten nuts, come off before they reach your workers or your buyers.",
         points: [
+          "Every nut checked, not a sample",
+          "Less hand inspection after the dehusker",
           "Built with processors in Karnataka",
-          "Designed for fresh nuts",
-          "Waitlist members see it first",
         ],
-        cta: "Join the dehusking waitlist",
+        cta: "See the areca sorter",
       },
       kn: {
         tag: "ತಯಾರಿಯಲ್ಲಿದೆ",
-        tagline: "ಕಾಯಿಗೆ ಹಾನಿಯಾಗದೆ ಸ್ವಚ್ಛ ಅಡಿಕೆ",
-        body: "ಅಡಿಕೆ ಸಂಸ್ಕರಣೆದಾರರಿಗಾಗಿ ಒಂದು ಯಂತ್ರ. ಕಾಯಿ ಒಡೆಯದಂತೆ, ಗೀರು ಬೀಳದಂತೆ ಸಿಪ್ಪೆ ಮತ್ತು ನಾರನ್ನು ತೆಗೆಯುತ್ತದೆ. ಹೀಗಾಗಿ ಪ್ರತಿ ಬ್ಯಾಚ್‌ನ ಹೆಚ್ಚಿನ ಭಾಗ ಉತ್ತಮ ದರ್ಜೆಯಲ್ಲಿ ಮಾರಾಟವಾಗುತ್ತದೆ.",
+        tagline: "ಸುಲಿದ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ",
+        body: "ಸ್ವಚ್ಛ ಅಡಿಕೆ ನೇರವಾಗಿ ಬೇಯಿಸಲು ಹೋಗುತ್ತದೆ. ನಾರು ಉಳಿದ ಅಡಿಕೆ ಮತ್ತು ಒಡೆದ ಅಥವಾ ಕೊಳೆತ ಅಡಿಕೆ ಕೆಲಸಗಾರರು ಅಥವಾ ಖರೀದಿದಾರರನ್ನು ತಲುಪುವ ಮೊದಲೇ ಬೇರೆಯಾಗುತ್ತವೆ.",
         points: [
+          "ಕೆಲವು ಮಾದರಿಗಳನ್ನಲ್ಲ, ಪ್ರತಿಯೊಂದು ಅಡಿಕೆಯನ್ನೂ ಪರಿಶೀಲಿಸುತ್ತದೆ",
+          "ಸುಲಿದ ನಂತರ ಕೈಯಿಂದ ಪರಿಶೀಲಿಸುವ ಕೆಲಸ ಕಡಿಮೆ",
           "ಕರ್ನಾಟಕದ ಸಂಸ್ಕರಣೆದಾರರೊಂದಿಗೆ ತಯಾರಿಸಲಾಗುತ್ತಿದೆ",
-          "ಹಸಿ ಅಡಿಕೆಗಾಗಿ ವಿನ್ಯಾಸ",
-          "ಕಾಯುವ ಪಟ್ಟಿಯ ಸದಸ್ಯರು ಮೊದಲು ನೋಡುತ್ತಾರೆ",
         ],
-        cta: "ಸುಲಿಯುವ ಯಂತ್ರದ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",
-      },
-    },
-  },
-  {
-    icon: FaRobot,
-    name: "Banas Farm Manager",
-    href: "/contact?interest=farm-manager",
-    copy: {
-      en: {
-        tag: "Coming later",
-        tagline: "A robot that helps run the farm",
-        body: "A ground robot that does routine work around the farm and reports what it sees, so growers spend less time on repetitive jobs.",
-        points: [
-          "Works alongside grading and dehusking",
-          "Designed with farming families",
-          "Join the watch list for updates",
-        ],
-        cta: "Join the watch list",
-      },
-      kn: {
-        tag: "ಮುಂದೆ ಬರಲಿದೆ",
-        tagline: "ತೋಟ ನಡೆಸಲು ನೆರವಾಗುವ ರೋಬೋಟ್",
-        body: "ತೋಟದ ದಿನನಿತ್ಯದ ಕೆಲಸಗಳನ್ನು ಮಾಡಿ, ತಾನು ಕಂಡದ್ದನ್ನು ತಿಳಿಸುವ ರೋಬೋಟ್. ಹೀಗಾಗಿ ಬೆಳೆಗಾರರು ಮತ್ತೆ ಮತ್ತೆ ಮಾಡುವ ಕೆಲಸಗಳಿಗೆ ಕಡಿಮೆ ಸಮಯ ಕೊಡಬಹುದು.",
-        points: [
-          "ಗ್ರೇಡಿಂಗ್ ಮತ್ತು ಸುಲಿಯುವ ಯಂತ್ರದ ಜೊತೆಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
-          "ಕೃಷಿ ಕುಟುಂಬಗಳೊಂದಿಗೆ ವಿನ್ಯಾಸ",
-          "ಹೊಸ ಸುದ್ದಿಗಾಗಿ ಮಾಹಿತಿ ಪಟ್ಟಿಗೆ ಸೇರಿ",
-        ],
-        cta: "ಮಾಹಿತಿ ಪಟ್ಟಿಗೆ ಸೇರಿ",
+        cta: "ವಿಂಗಡಣೆ ಯಂತ್ರ ನೋಡಿ (English)",
       },
     },
   },
@@ -149,13 +115,13 @@ const COPY = {
   en: {
     heading: "What we build",
     intro:
-      "Banas Intelligence is free and live today. Grading, dehusking and the farm manager robot follow, one at a time. Join the waitlist for the ones you want.",
+      "Banas Intelligence is free and live today. Our first machine is an AI sorter for fresh arecanut, and its waitlist is open.",
     sources: "Sources it reads",
   },
   kn: {
     heading: "ನಾವು ತಯಾರಿಸುವುದು",
     intro:
-      "Banas Intelligence ಇಂದೇ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿದೆ. ಗ್ರೇಡಿಂಗ್, ಸುಲಿಯುವ ಯಂತ್ರ ಮತ್ತು ತೋಟ ನಿರ್ವಹಣೆಯ ರೋಬೋಟ್ ಒಂದರ ನಂತರ ಒಂದು ಬರಲಿವೆ. ನಿಮಗೆ ಬೇಕಾದುದರ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ.",
+      "Banas Intelligence ಇಂದೇ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿದೆ. ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ, ಅದರ ಕಾಯುವ ಪಟ್ಟಿ ತೆರೆದಿದೆ.",
     sources: "ಇದು ಗಮನಿಸುವ ಮಾಹಿತಿ",
   },
 };
@@ -177,10 +143,20 @@ const Products: React.FC<{ lang?: Lang }> = ({ lang = "en" }) => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-10">
-            {products.map(({ icon: Icon, name, href, external, copy }) => {
+            {products.map(({ icon: Icon, name, href, external, englishOnly, image, copy }) => {
               const { tag, tagline, body, signals, points, cta } = copy[lang];
               return (
                 <div key={name} className="card p-8 flex flex-col bg-background">
+                  {image && (
+                    <Image
+                      src={image.src}
+                      alt={image.alt[lang]}
+                      width={image.width}
+                      height={image.height}
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className={`mb-6 h-56 w-full rounded-card ${image.contain ? "object-contain bg-surface border border-border" : "object-cover"}`}
+                    />
+                  )}
                   <div className="flex items-center justify-between mb-5">
                     <div className="icon-circle">
                       <Icon size={22} className="icon" />
@@ -235,7 +211,7 @@ const Products: React.FC<{ lang?: Lang }> = ({ lang = "en" }) => {
                     </a>
                   ) : (
                     <Link
-                      href={localPath(lang, href)}
+                      href={englishOnly ? href : localPath(lang, href)}
                       className="mt-auto inline-flex items-center gap-2 text-primary font-medium font-inter hover:gap-3 transition-all duration-200 w-fit"
                     >
                       {cta}

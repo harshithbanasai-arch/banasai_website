@@ -23,12 +23,12 @@ export const faqItems: FaqItem[] = [
   {
     question: "What physical AI products are you building?",
     answer:
-      "An ecosystem of three products: Banas Grading for produce lines (pilots open now), Banas Dehusking for arecanut processors (in development), and Banas Farm Manager, a ground robot for routine farm work (coming later).",
+      "Our first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development).",
   },
   {
-    question: "Who is Banas Grading for?",
+    question: "What is the Banas Areca Sorter?",
     answer:
-      "Mushroom growers and fresh produce packers in Ireland and the UK, and arecanut processors and traders in Karnataka, India. We are starting with a small group of pilots.",
+      "An AI sorter for arecanut processors. It sorts fresh nuts right after dehusking: clean nuts go on to boiling, nuts with fibre left on go to peeling, and cracked or rotten nuts come off. It is in development with processors in Karnataka, and the waitlist is open.",
   },
   {
     question: "How do I join a waitlist?",
@@ -61,12 +61,12 @@ const faqKannada: FaqItem[] = [
   {
     question: "ನೀವು ಯಾವ ಯಂತ್ರಗಳನ್ನು ತಯಾರಿಸುತ್ತಿದ್ದೀರಿ?",
     answer:
-      "ಮೂರು ಉತ್ಪನ್ನಗಳು: ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳಿಗೆ Banas Grading (ಪೈಲಟ್‌ಗಳು ಆರಂಭವಾಗಿವೆ), ಅಡಿಕೆ ಸಂಸ್ಕರಣೆದಾರರಿಗೆ Banas Dehusking (ತಯಾರಿಯಲ್ಲಿದೆ), ಮತ್ತು ತೋಟದ ದಿನನಿತ್ಯದ ಕೆಲಸಕ್ಕೆ Banas Farm Manager ರೋಬೋಟ್ (ಮುಂದೆ ಬರಲಿದೆ).",
+      "ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ Banas Areca Sorter, ಸುಲಿದ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ (ತಯಾರಿಯಲ್ಲಿದೆ).",
   },
   {
-    question: "Banas Grading ಯಾರಿಗಾಗಿ?",
+    question: "Banas Areca Sorter ಎಂದರೇನು?",
     answer:
-      "ಐರ್ಲೆಂಡ್ ಮತ್ತು ಯುಕೆಯ ಅಣಬೆ ಬೆಳೆಗಾರರು ಮತ್ತು ತಾಜಾ ಉತ್ಪನ್ನ ಪ್ಯಾಕರ್‌ಗಳು, ಹಾಗೂ ಕರ್ನಾಟಕದ ಅಡಿಕೆ ಸಂಸ್ಕರಣೆದಾರರು ಮತ್ತು ವ್ಯಾಪಾರಿಗಳಿಗಾಗಿ. ಕೆಲವು ಆಯ್ದ ಪೈಲಟ್‌ಗಳೊಂದಿಗೆ ಆರಂಭಿಸುತ್ತಿದ್ದೇವೆ.",
+      "ಅಡಿಕೆ ಸಂಸ್ಕರಣೆದಾರರಿಗಾಗಿ AI ವಿಂಗಡಣೆ ಯಂತ್ರ. ಸುಲಿದ ತಕ್ಷಣ ಹಸಿ ಅಡಿಕೆಯನ್ನು ವಿಂಗಡಿಸುತ್ತದೆ: ಸ್ವಚ್ಛ ಅಡಿಕೆ ಬೇಯಿಸಲು ಹೋಗುತ್ತದೆ, ನಾರು ಉಳಿದ ಅಡಿಕೆ ಸುಲಿಯಲು ಹೋಗುತ್ತದೆ, ಒಡೆದ ಅಥವಾ ಕೊಳೆತ ಅಡಿಕೆ ಬೇರೆಯಾಗುತ್ತದೆ. ಕರ್ನಾಟಕದ ಸಂಸ್ಕರಣೆದಾರರೊಂದಿಗೆ ತಯಾರಿಯಲ್ಲಿದೆ, ಕಾಯುವ ಪಟ್ಟಿ ತೆರೆದಿದೆ.",
   },
   {
     question: "ಕಾಯುವ ಪಟ್ಟಿಗೆ ಹೇಗೆ ಸೇರುವುದು?",

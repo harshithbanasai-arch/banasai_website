@@ -4,7 +4,7 @@ import { languageAlternates } from "components/i18n";
 
 const title = "Banas AI: ಅಡಿಕೆ ಬೆಳೆಗಾರರಿಗೆ ಉಚಿತ ಮಾರುಕಟ್ಟೆ ಮುನ್ಸೂಚನೆ";
 const description =
-  "Banas Intelligence ಅಡಿಕೆ ಬೆಳೆಗಾರರಿಗೆ ಉಚಿತ ಮಾರುಕಟ್ಟೆ ಮುನ್ಸೂಚನೆ ನೀಡುತ್ತದೆ. ನಮ್ಮ WhatsApp ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ, ಮತ್ತು ಗ್ರೇಡಿಂಗ್, ಸುಲಿಯುವ ಯಂತ್ರ ಹಾಗೂ ತೋಟದ ರೋಬೋಟ್‌ನ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ.";
+  "Banas Intelligence ಅಡಿಕೆ ಬೆಳೆಗಾರರಿಗೆ ಉಚಿತ ಮಾರುಕಟ್ಟೆ ಮುನ್ಸೂಚನೆ ನೀಡುತ್ತದೆ. ನಮ್ಮ WhatsApp ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ, ಮತ್ತು ಅಡಿಕೆ ವಿಂಗಡಣೆ ಯಂತ್ರದ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
