@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { FaBrain, FaCamera, FaCogs, FaRobot, FaArrowRight, FaFilter } from "react-icons/fa";
+import { FaBrain, FaCamera, FaArrowRight, FaFilter } from "react-icons/fa";
 import { type Lang, localPath } from "./i18n";
 
 // For now the live product is the Cloud Run deployment; switch to https://intel.banas-ai.com/ when live.
@@ -117,77 +117,19 @@ const products: Product[] = [
       },
     },
   },
-  {
-    icon: FaCogs,
-    name: "Banas Dehusking",
-    href: "/contact?interest=dehusking",
-    copy: {
-      en: {
-        tag: "In development",
-        tagline: "Clean nuts, without the damage",
-        body: "A machine for arecanut processors that takes the husk and fibre off without cracking or scuffing the nut, so more of every batch sells at the top grade.",
-        points: [
-          "Built with processors in Karnataka",
-          "Designed for fresh nuts",
-          "Waitlist members see it first",
-        ],
-        cta: "Join the dehusking waitlist",
-      },
-      kn: {
-        tag: "ತಯಾರಿಯಲ್ಲಿದೆ",
-        tagline: "ಕಾಯಿಗೆ ಹಾನಿಯಾಗದೆ ಸ್ವಚ್ಛ ಅಡಿಕೆ",
-        body: "ಅಡಿಕೆ ಸಂಸ್ಕರಣೆದಾರರಿಗಾಗಿ ಒಂದು ಯಂತ್ರ. ಕಾಯಿ ಒಡೆಯದಂತೆ, ಗೀರು ಬೀಳದಂತೆ ಸಿಪ್ಪೆ ಮತ್ತು ನಾರನ್ನು ತೆಗೆಯುತ್ತದೆ. ಹೀಗಾಗಿ ಪ್ರತಿ ಬ್ಯಾಚ್‌ನ ಹೆಚ್ಚಿನ ಭಾಗ ಉತ್ತಮ ದರ್ಜೆಯಲ್ಲಿ ಮಾರಾಟವಾಗುತ್ತದೆ.",
-        points: [
-          "ಕರ್ನಾಟಕದ ಸಂಸ್ಕರಣೆದಾರರೊಂದಿಗೆ ತಯಾರಿಸಲಾಗುತ್ತಿದೆ",
-          "ಹಸಿ ಅಡಿಕೆಗಾಗಿ ವಿನ್ಯಾಸ",
-          "ಕಾಯುವ ಪಟ್ಟಿಯ ಸದಸ್ಯರು ಮೊದಲು ನೋಡುತ್ತಾರೆ",
-        ],
-        cta: "ಸುಲಿಯುವ ಯಂತ್ರದ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",
-      },
-    },
-  },
-  {
-    icon: FaRobot,
-    name: "Banas Farm Manager",
-    href: "/contact?interest=farm-manager",
-    copy: {
-      en: {
-        tag: "Coming later",
-        tagline: "A robot that helps run the farm",
-        body: "A ground robot that does routine work around the farm and reports what it sees, so growers spend less time on repetitive jobs.",
-        points: [
-          "Works alongside grading and dehusking",
-          "Designed with farming families",
-          "Join the watch list for updates",
-        ],
-        cta: "Join the watch list",
-      },
-      kn: {
-        tag: "ಮುಂದೆ ಬರಲಿದೆ",
-        tagline: "ತೋಟ ನಡೆಸಲು ನೆರವಾಗುವ ರೋಬೋಟ್",
-        body: "ತೋಟದ ದಿನನಿತ್ಯದ ಕೆಲಸಗಳನ್ನು ಮಾಡಿ, ತಾನು ಕಂಡದ್ದನ್ನು ತಿಳಿಸುವ ರೋಬೋಟ್. ಹೀಗಾಗಿ ಬೆಳೆಗಾರರು ಮತ್ತೆ ಮತ್ತೆ ಮಾಡುವ ಕೆಲಸಗಳಿಗೆ ಕಡಿಮೆ ಸಮಯ ಕೊಡಬಹುದು.",
-        points: [
-          "ಗ್ರೇಡಿಂಗ್ ಮತ್ತು ಸುಲಿಯುವ ಯಂತ್ರದ ಜೊತೆಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
-          "ಕೃಷಿ ಕುಟುಂಬಗಳೊಂದಿಗೆ ವಿನ್ಯಾಸ",
-          "ಹೊಸ ಸುದ್ದಿಗಾಗಿ ಮಾಹಿತಿ ಪಟ್ಟಿಗೆ ಸೇರಿ",
-        ],
-        cta: "ಮಾಹಿತಿ ಪಟ್ಟಿಗೆ ಸೇರಿ",
-      },
-    },
-  },
 ];
 
 const COPY = {
   en: {
     heading: "What we build",
     intro:
-      "Banas Intelligence is free and live today. The areca sorter is our first machine, then grading, dehusking and the farm manager robot, one at a time. Join the waitlist for the ones you want.",
+      "Banas Intelligence is free and live today. Our first machine is an AI sorter for fresh arecanut, and grading for produce lines follows. Join the waitlist for the one you want.",
     sources: "Sources it reads",
   },
   kn: {
     heading: "ನಾವು ತಯಾರಿಸುವುದು",
     intro:
-      "Banas Intelligence ಇಂದೇ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿದೆ. ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ ಅಡಿಕೆ ವಿಂಗಡಣೆ ಯಂತ್ರ. ನಂತರ ಗ್ರೇಡಿಂಗ್, ಸುಲಿಯುವ ಯಂತ್ರ ಮತ್ತು ತೋಟ ನಿರ್ವಹಣೆಯ ರೋಬೋಟ್ ಒಂದರ ನಂತರ ಒಂದು ಬರಲಿವೆ. ನಿಮಗೆ ಬೇಕಾದುದರ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ.",
+      "Banas Intelligence ಇಂದೇ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿದೆ. ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ, ನಂತರ ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳಿಗೆ ಗ್ರೇಡಿಂಗ್. ನಿಮಗೆ ಬೇಕಾದುದರ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ.",
     sources: "ಇದು ಗಮನಿಸುವ ಮಾಹಿತಿ",
   },
 };

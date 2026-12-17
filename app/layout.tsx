@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | Banas AI",
   },
   description:
-    "Free arecanut market forecasts with Banas Intelligence, plus physical AI for farms and produce lines: grading, dehusking and a farm robot.",
+    "Free arecanut market forecasts with Banas Intelligence, plus an AI sorter for fresh arecanut and grading for produce lines.",
   applicationName: "Banas AI",
   authors: [{ name: "Banas AI" }],
   creator: "Banas AI",
@@ -31,8 +31,6 @@ export const metadata: Metadata = {
     "AI produce grading",
     "mushroom grading",
     "arecanut grading",
-    "arecanut dehusking machine",
-    "farm robot",
     "physical AI agriculture",
   ],
   alternates: { canonical: "/" },
@@ -43,7 +41,7 @@ export const metadata: Metadata = {
     siteName: "Banas AI",
     title: "Banas AI: free arecanut intelligence and physical AI",
     description:
-      "Banas Intelligence is free for the arecanut community. Our physical AI ecosystem starts with grading, then dehusking and a farm manager robot. Join the waitlist.",
+      "Banas Intelligence is free for the arecanut community. Our first machine is an AI sorter for fresh arecanut. Join the waitlist.",
     images: [
       {
         url: "/og-image.png",
@@ -57,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Banas AI: free arecanut intelligence and physical AI",
     description:
-      "Free arecanut forecasts, plus physical AI for grading, dehusking and farm work.",
+      "Free arecanut forecasts, plus an AI sorter for fresh arecanut.",
     images: ["/og-image.png"],
   },
   robots: {
@@ -86,15 +84,13 @@ const organizationJsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}/banas_logo.jpg`,
   description:
-    "Banas AI runs Banas Intelligence, a free agentic forecasting tool for the arecanut community, and is building physical AI for food and agriculture. Its first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development). Other products: Banas Grading (pilots with growers, packers and processors in Ireland, the UK and India), Banas Dehusking for arecanut processors, and the Banas Farm Manager robot.",
+    "Banas AI runs Banas Intelligence, a free agentic forecasting tool for the arecanut community, and is building physical AI for food and agriculture. Its first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development). Next comes Banas Grading for produce lines (pilots with growers, packers and processors in Ireland, the UK and India).",
   email: "contact@banas-ai.com",
   address: { "@type": "PostalAddress", addressRegion: "Karnataka", addressCountry: "IN" },
   knowsAbout: [
     "Arecanut sorting",
     "Arecanut market forecasting",
     "Produce grading",
-    "Arecanut dehusking",
-    "Agricultural robotics",
     "Physical AI",
   ],
   areaServed: ["IE", "GB", "IN"],

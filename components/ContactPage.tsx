@@ -31,16 +31,6 @@ const INTERESTS = [
     label: { en: "Waitlist: Banas Grading (produce lines)", kn: "ಕಾಯುವ ಪಟ್ಟಿ: Banas Grading (ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳು)" },
   },
   {
-    key: "dehusking",
-    value: "Waitlist: Banas Dehusking",
-    label: { en: "Waitlist: Banas Dehusking (arecanut)", kn: "ಕಾಯುವ ಪಟ್ಟಿ: Banas Dehusking (ಅಡಿಕೆ)" },
-  },
-  {
-    key: "farm-manager",
-    value: "Watch list: Banas Farm Manager",
-    label: { en: "Watch list: Banas Farm Manager robot", kn: "ಮಾಹಿತಿ ಪಟ್ಟಿ: Banas Farm Manager ರೋಬೋಟ್" },
-  },
-  {
     key: "intelligence",
     value: "Banas Intelligence community",
     label: { en: "Banas Intelligence (free community)", kn: "Banas Intelligence (ಉಚಿತ ಸಮುದಾಯ)" },
@@ -61,7 +51,7 @@ const COPY = {
   en: {
     title: "Join the waitlist",
     intro:
-      "Pick the product you want first: grading, dehusking or the farm manager robot. Waitlist members hear first and get first access to pilots.",
+      "Pick the product you want first: the areca sorter or grading. Waitlist members hear first and get first access to pilots.",
     email: "Email",
     locations: "Locations",
     locationsBody: "Dublin, Karnataka (Bengaluru) & across regions",
@@ -85,7 +75,7 @@ const COPY = {
   kn: {
     title: "ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",
     intro:
-      "ನಿಮಗೆ ಮೊದಲು ಬೇಕಾದ ಉತ್ಪನ್ನವನ್ನು ಆರಿಸಿ: ಗ್ರೇಡಿಂಗ್, ಸುಲಿಯುವ ಯಂತ್ರ ಅಥವಾ ತೋಟ ನಿರ್ವಹಣೆಯ ರೋಬೋಟ್. ಕಾಯುವ ಪಟ್ಟಿಯ ಸದಸ್ಯರಿಗೆ ಸುದ್ದಿ ಮೊದಲು ತಿಳಿಯುತ್ತದೆ ಮತ್ತು ಪೈಲಟ್‌ಗಳಲ್ಲಿ ಮೊದಲ ಅವಕಾಶ ಸಿಗುತ್ತದೆ.",
+      "ನಿಮಗೆ ಮೊದಲು ಬೇಕಾದ ಉತ್ಪನ್ನವನ್ನು ಆರಿಸಿ: ಅಡಿಕೆ ವಿಂಗಡಣೆ ಯಂತ್ರ ಅಥವಾ ಗ್ರೇಡಿಂಗ್. ಕಾಯುವ ಪಟ್ಟಿಯ ಸದಸ್ಯರಿಗೆ ಸುದ್ದಿ ಮೊದಲು ತಿಳಿಯುತ್ತದೆ ಮತ್ತು ಪೈಲಟ್‌ಗಳಲ್ಲಿ ಮೊದಲ ಅವಕಾಶ ಸಿಗುತ್ತದೆ.",
     email: "ಇಮೇಲ್",
     locations: "ಸ್ಥಳಗಳು",
     locationsBody: "ಡಬ್ಲಿನ್, ಕರ್ನಾಟಕ (ಬೆಂಗಳೂರು) ಮತ್ತು ಇತರೆಡೆ",

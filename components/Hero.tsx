@@ -9,9 +9,9 @@ const COPY = {
   en: {
     badgeLabel: "Now Live",
     badge: "Banas Intelligence is free to use",
-    subtitle: "Market forecasts for arecanut growers, and machines for the hardest farm work",
+    subtitle: "Market forecasts for arecanut growers, and AI machines for processors",
     intro:
-      "is our free arecanut market forecast. We are also building machines for farms and processing lines, starting with grading, then dehusking, then a farm manager robot.",
+      "is our free arecanut market forecast. We are also building machines for processing lines, starting with an AI sorter for fresh arecanut.",
     useIntel: "Use Banas Intelligence free",
     community: "Join our WhatsApp community",
     waitlist: "Join the Waitlist",
@@ -19,9 +19,9 @@ const COPY = {
   kn: {
     badgeLabel: "ಈಗ ಲಭ್ಯ",
     badge: "Banas Intelligence ಬಳಕೆ ಉಚಿತ",
-    subtitle: "ಅಡಿಕೆ ಬೆಳೆಗಾರರಿಗೆ ಮಾರುಕಟ್ಟೆ ಮುನ್ಸೂಚನೆ, ಮತ್ತು ಕೃಷಿಯ ಕಠಿಣ ಕೆಲಸಗಳಿಗೆ ಯಂತ್ರಗಳು",
+    subtitle: "ಅಡಿಕೆ ಬೆಳೆಗಾರರಿಗೆ ಮಾರುಕಟ್ಟೆ ಮುನ್ಸೂಚನೆ, ಮತ್ತು ಸಂಸ್ಕರಣೆದಾರರಿಗೆ AI ಯಂತ್ರಗಳು",
     intro:
-      "ನಮ್ಮ ಉಚಿತ ಅಡಿಕೆ ಮಾರುಕಟ್ಟೆ ಮುನ್ಸೂಚನೆ ಸೇವೆ. ತೋಟಗಳು ಮತ್ತು ಸಂಸ್ಕರಣಾ ಘಟಕಗಳಿಗಾಗಿ ನಾವು ಯಂತ್ರಗಳನ್ನೂ ತಯಾರಿಸುತ್ತಿದ್ದೇವೆ: ಮೊದಲು ಗ್ರೇಡಿಂಗ್, ನಂತರ ಅಡಿಕೆ ಸುಲಿಯುವ ಯಂತ್ರ, ನಂತರ ತೋಟ ನಿರ್ವಹಣೆಯ ರೋಬೋಟ್.",
+      "ನಮ್ಮ ಉಚಿತ ಅಡಿಕೆ ಮಾರುಕಟ್ಟೆ ಮುನ್ಸೂಚನೆ ಸೇವೆ. ಸಂಸ್ಕರಣಾ ಘಟಕಗಳಿಗಾಗಿ ನಾವು ಯಂತ್ರಗಳನ್ನೂ ತಯಾರಿಸುತ್ತಿದ್ದೇವೆ: ಮೊದಲು ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ.",
     useIntel: "Banas Intelligence ಉಚಿತವಾಗಿ ಬಳಸಿ",
     community: "ನಮ್ಮ WhatsApp ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ",
     waitlist: "ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",

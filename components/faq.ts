@@ -23,7 +23,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "What physical AI products are you building?",
     answer:
-      "Our first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development). After it come Banas Grading for produce lines (pilots open now), Banas Dehusking for arecanut processors (in development), and Banas Farm Manager, a ground robot for routine farm work (coming later).",
+      "Our first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development). After it comes Banas Grading for produce lines (pilots open now).",
   },
   {
     question: "What is the Banas Areca Sorter?",
@@ -66,7 +66,7 @@ const faqKannada: FaqItem[] = [
   {
     question: "ನೀವು ಯಾವ ಯಂತ್ರಗಳನ್ನು ತಯಾರಿಸುತ್ತಿದ್ದೀರಿ?",
     answer:
-      "ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ Banas Areca Sorter, ಸುಲಿದ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ (ತಯಾರಿಯಲ್ಲಿದೆ). ನಂತರ ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳಿಗೆ Banas Grading (ಪೈಲಟ್‌ಗಳು ಆರಂಭವಾಗಿವೆ), ಅಡಿಕೆ ಸಂಸ್ಕರಣೆದಾರರಿಗೆ Banas Dehusking (ತಯಾರಿಯಲ್ಲಿದೆ), ಮತ್ತು ತೋಟದ ದಿನನಿತ್ಯದ ಕೆಲಸಕ್ಕೆ Banas Farm Manager ರೋಬೋಟ್ (ಮುಂದೆ ಬರಲಿದೆ).",
+      "ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ Banas Areca Sorter, ಸುಲಿದ ಹಸಿ ಅಡಿಕೆಗೆ AI ವಿಂಗಡಣೆ ಯಂತ್ರ (ತಯಾರಿಯಲ್ಲಿದೆ). ನಂತರ ಉತ್ಪನ್ನ ಲೈನ್‌ಗಳಿಗೆ Banas Grading (ಪೈಲಟ್‌ಗಳು ಆರಂಭವಾಗಿವೆ).",
   },
   {
     question: "Banas Areca Sorter ಎಂದರೇನು?",
