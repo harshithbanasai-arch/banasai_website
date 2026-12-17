@@ -34,13 +34,13 @@ const products: Product[] = [
     href: INTEL_URL,
     external: true,
     image: {
-      src: "/images/intel-forecast-chart.svg",
-      width: 1100,
-      height: 450,
+      src: "/images/intel-price-chart.jpg",
+      width: 1400,
+      height: 567,
       contain: true,
       alt: {
-        en: "Arecanut price chart with a forecast line and its likely range",
-        kn: "ಮುನ್ಸೂಚನೆ ಮತ್ತು ಸಂಭವನೀಯ ವ್ಯಾಪ್ತಿಯೊಂದಿಗೆ ಅಡಿಕೆ ಬೆಲೆಯ ಚಾರ್ಟ್",
+        en: "Banas Intelligence chart of arecanut prices against the 2-year normal",
+        kn: "2 ವರ್ಷದ ಸಾಮಾನ್ಯ ಮಟ್ಟದೊಂದಿಗೆ ಅಡಿಕೆ ಬೆಲೆಯ Banas Intelligence ಚಾರ್ಟ್",
       },
     },
     copy: {
