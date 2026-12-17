@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { FaBrain, FaCamera, FaArrowRight, FaFilter } from "react-icons/fa";
 import { type Lang, localPath } from "./i18n";
 
@@ -22,6 +23,7 @@ type Product = {
   external?: boolean;
   // English-only page: link to it as is from the Kannada homepage too.
   englishOnly?: boolean;
+  image?: { src: string; width: number; height: number; alt: Record<Lang, string> };
   copy: Record<Lang, ProductCopy>;
 };
 
@@ -63,6 +65,15 @@ const products: Product[] = [
     name: "Banas Areca Sorter",
     href: "/areca-sorter",
     englishOnly: true,
+    image: {
+      src: "/images/areca-fibre-vs-clean.jpg",
+      width: 900,
+      height: 1377,
+      alt: {
+        en: "Fresh arecanut with fibre left on, next to clean nuts",
+        kn: "ನಾರು ಉಳಿದ ಹಸಿ ಅಡಿಕೆ ಮತ್ತು ಸ್ವಚ್ಛ ಅಡಿಕೆ",
+      },
+    },
     copy: {
       en: {
         tag: "In development",
@@ -151,10 +162,20 @@ const Products: React.FC<{ lang?: Lang }> = ({ lang = "en" }) => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-10">
-            {products.map(({ icon: Icon, name, href, external, englishOnly, copy }) => {
+            {products.map(({ icon: Icon, name, href, external, englishOnly, image, copy }) => {
               const { tag, tagline, body, signals, points, cta } = copy[lang];
               return (
                 <div key={name} className="card p-8 flex flex-col bg-background">
+                  {image && (
+                    <Image
+                      src={image.src}
+                      alt={image.alt[lang]}
+                      width={image.width}
+                      height={image.height}
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className="mb-6 h-56 w-full rounded-card object-cover"
+                    />
+                  )}
                   <div className="flex items-center justify-between mb-5">
                     <div className="icon-circle">
                       <Icon size={22} className="icon" />

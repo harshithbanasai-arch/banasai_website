@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Header from "components/Header";
 import Footer from "components/Footer";
 import { SORTER_NAME, SORTER_SUMMARY, sorterFaq, sorterPoints } from "components/sorter";
@@ -25,7 +26,7 @@ const productJsonLd = {
   name: SORTER_NAME,
   description: SORTER_SUMMARY,
   url: PAGE_URL,
-  image: `${SITE_URL}/og-image.png`,
+  image: `${SITE_URL}/images/areca-fibre-vs-clean.jpg`,
   category: "Agricultural sorting machine",
   brand: { "@type": "Brand", name: "Banas AI" },
   manufacturer: {
@@ -54,7 +55,8 @@ export default function ArecaSorterPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <main className="bg-background">
         <section className="section-padding hero-bg">
-          <div className="mx-auto max-w-4xl px-5 sm:px-8">
+          <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-5 sm:px-8 md:grid-cols-[3fr_2fr]">
+            <div>
             <p className="label-text">In development · Waitlist open</p>
             <h1 className="mt-3 font-sora text-4xl font-bold text-primary md:text-5xl">
               AI sorter for fresh arecanut
@@ -68,19 +70,44 @@ export default function ArecaSorterPage() {
                 Common questions
               </a>
             </div>
+            </div>
+            <Image
+              src="/images/areca-fibre-vs-clean.jpg"
+              alt="Fresh arecanut with fibre left on (top) and clean nuts (bottom)"
+              width={900}
+              height={1377}
+              priority
+              sizes="(min-width: 768px) 40vw, 100vw"
+              className="mx-auto max-h-[520px] w-auto rounded-card"
+            />
           </div>
         </section>
 
         <section className="section-padding bg-surface">
           <div className="mx-auto max-w-5xl px-5 sm:px-8">
             <h2 className="font-sora text-3xl font-semibold text-body-text">What it does for your line</h2>
-            <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-              {sorterPoints.map(({ title, body }) => (
-                <div key={title} className="card bg-background p-6">
-                  <h3 className="font-sora text-xl font-semibold text-body-text">{title}</h3>
-                  <p className="mt-2 font-light leading-relaxed text-muted-text">{body}</p>
-                </div>
-              ))}
+            <div className="mt-10 grid grid-cols-1 items-start gap-8 md:grid-cols-2">
+              <figure>
+                <Image
+                  src="/images/areca-fibre-nut.jpg"
+                  alt="A fresh arecanut with fibre still on after dehusking"
+                  width={1080}
+                  height={900}
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="w-full h-auto rounded-card"
+                />
+                <figcaption className="mt-3 text-sm text-muted-text">
+                  A nut with fibre left on after dehusking. Today workers find these by hand.
+                </figcaption>
+              </figure>
+              <div className="grid grid-cols-1 gap-4">
+                {sorterPoints.map(({ title, body }) => (
+                  <div key={title} className="card bg-background p-6">
+                    <h3 className="font-sora text-xl font-semibold text-body-text">{title}</h3>
+                    <p className="mt-2 font-light leading-relaxed text-muted-text">{body}</p>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </section>
