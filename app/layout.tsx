@@ -12,7 +12,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Banas AI: AI-powered machines for agri-food processing",
+    default: "Banas AI: physical AI for agri-food processing",
     template: "%s | Banas AI",
   },
   description:
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: "Banas AI",
-    title: "Banas AI: AI-powered machines for agri-food processing",
+    title: "Banas AI: physical AI for agri-food processing",
     description:
       "AI-powered machines for agri-food processing, starting with a sorter for fresh arecanut. Join the waitlist.",
     images: [
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Banas AI: AI-powered machines for agri-food processing",
+    title: "Banas AI: physical AI for agri-food processing",
     description:
       "AI-powered machines for agri-food processing, starting with a sorter for fresh arecanut.",
     images: ["/og-image.png"],
