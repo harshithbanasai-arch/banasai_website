@@ -13,8 +13,8 @@ const INTEL_URL = "https://banas-intel-api-1083326444190.asia-south1.run.app/";
 
 const COPY = {
   en: {
-    heroEyebrow: "Physical AI · Food processing",
-    heroTitle: "Physical AI for food processing",
+    heroEyebrow: "Physical AI · Agri-food processing",
+    heroTitle: "AI-powered machines for agri-food processing",
     heroBody:
       "We build machines that check every item on a processing line and sort it as it moves. Our first machine sorts fresh arecanut straight after dehusking.",
     heroWaitlist: "Join the sorter waitlist",
@@ -81,8 +81,8 @@ const COPY = {
     ctaContact: "Contact us",
   },
   kn: {
-    heroEyebrow: "ಫಿಸಿಕಲ್ AI · ಆಹಾರ ಸಂಸ್ಕರಣೆ",
-    heroTitle: "ಆಹಾರ ಸಂಸ್ಕರಣೆಗೆ ಫಿಸಿಕಲ್ AI",
+    heroEyebrow: "ಫಿಸಿಕಲ್ AI · ಕೃಷಿ ಮತ್ತು ಆಹಾರ ಸಂಸ್ಕರಣೆ",
+    heroTitle: "ಕೃಷಿ ಮತ್ತು ಆಹಾರ ಸಂಸ್ಕರಣೆಗೆ AI ಯಂತ್ರಗಳು",
     heroBody:
       "ಸಂಸ್ಕರಣಾ ಲೈನ್‌ನಲ್ಲಿ ಸಾಗುವ ಪ್ರತಿಯೊಂದನ್ನೂ ಪರಿಶೀಲಿಸಿ ವಿಂಗಡಿಸುವ ಯಂತ್ರಗಳನ್ನು ನಾವು ತಯಾರಿಸುತ್ತೇವೆ. ನಮ್ಮ ಮೊದಲ ಯಂತ್ರ ಸುಲಿದ ತಕ್ಷಣ ಹಸಿ ಅಡಿಕೆಯನ್ನು ವಿಂಗಡಿಸುತ್ತದೆ.",
     heroWaitlist: "ವಿಂಗಡಣೆ ಯಂತ್ರದ ಕಾಯುವ ಪಟ್ಟಿಗೆ ಸೇರಿ",
