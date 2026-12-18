@@ -12,11 +12,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Banas AI: physical AI for food processing",
+    default: "Banas AI: physical AI for agri-food processing",
     template: "%s | Banas AI",
   },
   description:
-    "Banas AI builds AI machines for food processing lines. Our first machine sorts fresh arecanut after dehusking. Plus Banas Intelligence, free arecanut market forecasts.",
+    "Banas AI builds AI-powered machines for agri-food processing. Our first machine sorts fresh arecanut after dehusking. Plus Banas Intelligence, free arecanut market forecasts.",
   applicationName: "Banas AI",
   authors: [{ name: "Banas AI" }],
   creator: "Banas AI",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     "Banas AI",
     "physical AI company India",
     "AI sorting machine food processing",
+    "AI-powered machines agri-food processing",
     "Banas Intelligence",
     "arecanut price forecast",
     "free arecanut market intelligence",
@@ -38,9 +39,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: "Banas AI",
-    title: "Banas AI: physical AI for food processing",
+    title: "Banas AI: physical AI for agri-food processing",
     description:
-      "AI machines for food processing lines, starting with a sorter for fresh arecanut. Join the waitlist.",
+      "AI-powered machines for agri-food processing, starting with a sorter for fresh arecanut. Join the waitlist.",
     images: [
       {
         url: "/og-image.png",
@@ -52,9 +53,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Banas AI: physical AI for food processing",
+    title: "Banas AI: physical AI for agri-food processing",
     description:
-      "AI machines for food processing lines, starting with a sorter for fresh arecanut.",
+      "AI-powered machines for agri-food processing, starting with a sorter for fresh arecanut.",
     images: ["/og-image.png"],
   },
   robots: {
@@ -83,7 +84,7 @@ const organizationJsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}/banas_logo.jpg`,
   description:
-    "Banas AI is a physical AI company building AI machines for food processing lines. Its first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development). It also runs Banas Intelligence, a free market forecasting tool for the arecanut community.",
+    "Banas AI is a physical AI company building AI-powered machines for agri-food processing. Its first machine is the Banas Areca Sorter, an AI sorter for fresh arecanut after dehusking (in development). It also runs Banas Intelligence, a free market forecasting tool for the arecanut community.",
   email: "contact@banas-ai.com",
   address: { "@type": "PostalAddress", addressRegion: "Karnataka", addressCountry: "IN" },
   knowsAbout: [
