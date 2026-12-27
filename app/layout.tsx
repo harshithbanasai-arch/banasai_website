@@ -89,6 +89,8 @@ const organizationJsonLd = {
   address: { "@type": "PostalAddress", addressRegion: "Karnataka", addressCountry: "IN" },
   knowsAbout: [
     "Arecanut sorting",
+    "Arecanut grading",
+    "Fresh arecanut dehusking",
     "Arecanut market forecasting",
     "Physical AI",
   ],

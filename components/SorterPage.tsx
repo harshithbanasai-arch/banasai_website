@@ -7,6 +7,11 @@ import { type Lang, localPath } from "components/i18n";
 
 const SITE_URL = "https://www.banas-ai.com";
 
+const GUIDE_LINK = {
+  en: { lead: "Want the background?", text: "Why fibre stays on fresh arecanut after dehusking" },
+  kn: { lead: "ಹಿನ್ನೆಲೆ ತಿಳಿಯಬೇಕೇ?", text: "ಸುಲಿದ ನಂತರ ಹಸಿ ಅಡಿಕೆಯಲ್ಲಿ ನಾರು ಏಕೆ ಉಳಿಯುತ್ತದೆ" },
+};
+
 // The Banas Areca Sorter page, shared by /areca-sorter (English) and /kn/areca-sorter (Kannada).
 export default function SorterPage({ lang }: { lang: Lang }) {
   const t = SORTER_COPY[lang];
@@ -137,6 +142,12 @@ export default function SorterPage({ lang }: { lang: Lang }) {
               {t.closing}{" "}
               <Link href={waitlistHref} className="font-medium text-primary underline">
                 {t.closingLink}
+              </Link>
+            </p>
+            <p className="mt-4 text-muted-text">
+              {GUIDE_LINK[lang].lead}{" "}
+              <Link href={localPath(lang, "/guides/fresh-arecanut-fibre-after-dehusking")} className="font-medium text-primary underline">
+                {GUIDE_LINK[lang].text}
               </Link>
             </p>
           </div>
