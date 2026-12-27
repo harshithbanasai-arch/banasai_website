@@ -54,12 +54,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly",
       priority: 0.8,
     },
-    ...GUIDES.map((guide) => ({
-      url: `${base}/guides/${guide.slug}`,
-      lastModified: new Date(guide.updated),
-      changeFrequency: "monthly" as const,
+    {
+      url: `${base}/kn/guides`,
+      changeFrequency: "weekly",
       priority: 0.7,
-    })),
+    },
+    ...(["en", "kn"] as const).flatMap((lang) =>
+      GUIDES[lang].map((guide) => ({
+        url: `${base}${lang === "kn" ? "/kn" : ""}/guides/${guide.slug}`,
+        lastModified: new Date(guide.updated),
+        changeFrequency: "monthly" as const,
+        priority: lang === "en" ? 0.7 : 0.6,
+      })),
+    ),
     ...posts.map((post) => ({
       url: `${base}/blog/${post.slug}`,
       lastModified: post.updatedAt,
