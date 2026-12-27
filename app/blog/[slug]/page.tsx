@@ -6,6 +6,7 @@ import Footer from "components/Footer";
 import PostBody from "components/blog/PostBody";
 import { formatDate, getPost, getPosts, imageUrl } from "components/blog/api";
 import { WHATSAPP_COMMUNITY_URL } from "components/community";
+import { GUIDES } from "components/guides";
 
 // Must be a literal for Next.js; keep in step with BLOG_REVALIDATE.
 export const revalidate = 300;
@@ -88,6 +89,23 @@ export default async function PostPage({ params }: Params) {
             </div>
           </div>
           <div className="card mt-10 p-6 sm:p-10">
+            <p className="font-sora text-lg font-semibold text-primary">Arecanut guides</p>
+            <ul className="mt-3 space-y-2">
+              {GUIDES.en.map((g) => (
+                <li key={g.slug}>
+                  <Link href={`/guides/${g.slug}`} className="text-primary underline">
+                    {g.title}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link href="/areca-sorter" className="text-primary underline">
+                  Banas Areca Sorter: AI sorter for fresh arecanut after dehusking
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div className="card mt-6 p-6 sm:p-10">
             <p className="font-sora text-lg font-semibold text-primary">Join the Banas growers&apos; community</p>
             <p className="mt-2 text-muted-text">
               Market updates, crop care tips and scheme news, shared free on WhatsApp.
