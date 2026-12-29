@@ -50,6 +50,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.8,
     },
     {
+      url: `${base}/learn`,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${base}/kn/learn`,
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
+    {
       url: `${base}/guides`,
       changeFrequency: "weekly",
       priority: 0.8,
