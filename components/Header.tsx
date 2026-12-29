@@ -9,7 +9,7 @@ const COPY = {
     ecosystem: "Ecosystem",
     sorter: "Areca Sorter",
     blog: "Blog",
-    learn: "Learn",
+    learn: "Resources",
     community: "Community",
     contact: "Contact",
     cta: "Join the waitlist",
@@ -22,7 +22,7 @@ const COPY = {
     ecosystem: "ಉತ್ಪನ್ನಗಳು",
     sorter: "ವಿಂಗಡಣೆ ಯಂತ್ರ",
     blog: "ಬ್ಲಾಗ್",
-    learn: "ಕಲಿಯಿರಿ",
+    learn: "ಮಾಹಿತಿ",
     community: "ಸಮುದಾಯ",
     contact: "ಸಂಪರ್ಕ",
     cta: "ಕಾಯುವ ಪಟ್ಟಿ",
@@ -72,7 +72,7 @@ export default function Header({ lang = "en", switchHref }: HeaderProps) {
               </Link>
             </li>
             <li>
-              <Link href={localPath(lang, "/learn")} className={navLink}>
+              <Link href={localPath(lang, "/resources")} className={navLink}>
                 {t.learn}
               </Link>
             </li>

@@ -10,7 +10,7 @@ const t = LEARN_COPY.kn;
 export const metadata: Metadata = {
   title: t.metaTitle,
   description: t.metaDescription,
-  alternates: { canonical: "/kn/learn", languages: languageAlternates("/learn") },
+  alternates: { canonical: "/kn/resources", languages: languageAlternates("/resources") },
 };
 
 export default function Page() {

@@ -10,7 +10,7 @@ const COPY = {
     home: "Home",
     ecosystem: "Ecosystem",
     sorter: "Areca Sorter",
-    guides: "Learn",
+    guides: "Resources",
     community: "Community",
     contact: "Contact",
     rights: "All rights reserved.",
@@ -21,7 +21,7 @@ const COPY = {
     home: "ಮುಖಪುಟ",
     ecosystem: "ಉತ್ಪನ್ನಗಳು",
     sorter: "ವಿಂಗಡಣೆ ಯಂತ್ರ",
-    guides: "ಕಲಿಯಿರಿ",
+    guides: "ಮಾಹಿತಿ",
     community: "ಸಮುದಾಯ",
     contact: "ಸಂಪರ್ಕ",
     rights: "ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
@@ -53,7 +53,7 @@ const Footer = ({ lang = "en" }: { lang?: Lang }) => {
             <Link href={localPath(lang, "/areca-sorter")} className="hover:text-primary transition-colors text-sm">
               {t.sorter}
             </Link>
-            <Link href={localPath(lang, "/learn")} className="hover:text-primary transition-colors text-sm">
+            <Link href={localPath(lang, "/resources")} className="hover:text-primary transition-colors text-sm">
               {t.guides}
             </Link>
             <a href="https://banas-intel-api-1083326444190.asia-south1.run.app/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-sm">

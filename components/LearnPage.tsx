@@ -5,13 +5,13 @@ import { GUIDES } from "components/guides";
 import { formatDate, getPosts } from "components/blog/api";
 import { type Lang, localPath } from "components/i18n";
 
-// One "Learn" hub that lists the guides first, then the latest blog posts.
+// One "Resources" hub that lists the guides first, then the latest blog posts.
 // /guides and /blog stay as they are; this page only brings them together.
 export const LEARN_COPY = {
   en: {
-    metaTitle: "Learn: arecanut guides and news",
+    metaTitle: "Resources: arecanut guides and news",
     metaDescription: "Guides on arecanut grades, prices, dehusking and sorting, plus market updates and crop care news for growers and processors.",
-    label: "Learn",
+    label: "Resources",
     title: "Arecanut guides and news",
     intro: "Plain answers on grades, prices, dehusking and sorting, plus the latest market and crop care updates.",
     guides: "Guides",
@@ -22,9 +22,9 @@ export const LEARN_COPY = {
     noPosts: "The first post is on its way.",
   },
   kn: {
-    metaTitle: "ಕಲಿಯಿರಿ: ಅಡಿಕೆ ಮಾರ್ಗದರ್ಶಿಗಳು ಮತ್ತು ಸುದ್ದಿ",
+    metaTitle: "ಮಾಹಿತಿ: ಅಡಿಕೆ ಮಾರ್ಗದರ್ಶಿಗಳು ಮತ್ತು ಸುದ್ದಿ",
     metaDescription: "ಅಡಿಕೆ ದರ್ಜೆ, ಬೆಲೆ, ಸುಲಿಯುವಿಕೆ ಮತ್ತು ವಿಂಗಡಣೆ ಕುರಿತ ಮಾರ್ಗದರ್ಶಿಗಳು, ಜೊತೆಗೆ ರೈತರು ಮತ್ತು ಸಂಸ್ಕರಣಾ ಘಟಕಗಳಿಗೆ ಮಾರುಕಟ್ಟೆ ಮತ್ತು ಬೆಳೆ ಆರೈಕೆ ಸುದ್ದಿ.",
-    label: "ಕಲಿಯಿರಿ",
+    label: "ಮಾಹಿತಿ",
     title: "ಅಡಿಕೆ ಮಾರ್ಗದರ್ಶಿಗಳು ಮತ್ತು ಸುದ್ದಿ",
     intro: "ದರ್ಜೆ, ಬೆಲೆ, ಸುಲಿಯುವಿಕೆ ಮತ್ತು ವಿಂಗಡಣೆ ಬಗ್ಗೆ ಸರಳ ಉತ್ತರಗಳು, ಜೊತೆಗೆ ಇತ್ತೀಚಿನ ಮಾರುಕಟ್ಟೆ ಮತ್ತು ಬೆಳೆ ಆರೈಕೆ ಸುದ್ದಿ.",
     guides: "ಮಾರ್ಗದರ್ಶಿಗಳು",
@@ -42,7 +42,7 @@ export default async function LearnPage({ lang }: { lang: Lang }) {
 
   return (
     <div lang={lang}>
-      <Header lang={lang} switchHref={localPath(lang === "en" ? "kn" : "en", "/learn")} />
+      <Header lang={lang} switchHref={localPath(lang === "en" ? "kn" : "en", "/resources")} />
       <main className="section-padding bg-background">
         <div className="mx-auto max-w-5xl px-5 sm:px-8">
           <p className="label-text">{t.label}</p>
